@@ -18,15 +18,15 @@ const visitIncludes = [
 function Services() {
   return (
     <>
-      <PageHeader eyebrow="Services" title="Care that comes to you.">
-        <p>Concierge mobile chiropractic.</p>
+      <PageHeader eyebrow="Services" title="Care that’s built around you.">
+        <p>One-on-one chiropractic care, in a private office.</p>
       </PageHeader>
 
       <section className="section section--sand">
         <div className="split split--top">
           <div>
-            <p className="eyebrow">60-minute house call</p>
-            <h2 className="heading">A full one-on-one appointment, brought to you.</h2>
+            <p className="eyebrow">60-minute visit</p>
+            <h2 className="heading">A full one-on-one appointment, built around you.</h2>
           </div>
           <div>
             <p className="prose prose--lead">Your visit may include:</p>

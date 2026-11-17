@@ -7,7 +7,7 @@ import Hero from '../../sections/Hero/Hero'
 import Investment from '../../sections/Investment/Investment'
 import JournalSection from '../../sections/JournalSection/JournalSection'
 import MeetDoctor from '../../sections/MeetDoctor/MeetDoctor'
-import MobileVisit from '../../sections/MobileVisit/MobileVisit'
+import OfficeVisit from '../../sections/OfficeVisit/OfficeVisit'
 import Press from '../../sections/Press/Press'
 import RightPlace from '../../sections/RightPlace/RightPlace'
 import ServicesDark from '../../sections/ServicesDark/ServicesDark'
@@ -25,7 +25,7 @@ function Home() {
       <MeetDoctor />
       <Approach />
       <Timeline />
-      <MobileVisit />
+      <OfficeVisit />
       <ServicesDark />
       <Investment />
       <Credentials />

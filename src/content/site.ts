@@ -51,6 +51,13 @@ export const REVIEWS_URL: string | null = null
 
 export const INSTAGRAM_HANDLE = 'thechiropractiff'
 
+// Office details. Replace the bracketed placeholders once they are final.
+export const OFFICE_ADDRESS = '[Office address], Orange County, CA'
+export const OFFICE_HOURS = '[Office hours]'
+export const OFFICE_PARKING = '[Parking details]'
+// Google Maps link for "Get directions" buttons. They point to the office page until this is set.
+export const MAPS_URL: string | null = null
+
 export const navLinks: NavItem[] = [
   { label: 'About', to: '/about' },
   { label: 'Services', to: '/services' },
@@ -66,6 +73,7 @@ export const footerLinks: NavItem[] = [
   { label: 'Services', to: '/services' },
   { label: 'How It Works', to: '/how-it-works' },
   { label: 'What I Treat', to: '/what-i-treat' },
+  { label: 'The Office', to: '/the-office' },
   { label: 'Journal', to: '/journal' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
@@ -200,8 +208,8 @@ export const extraFaqs: Faq[] = [
       "Absolutely. You don't need to be strong, flexible, athletic, or experienced with exercise. Everyone starts somewhere.",
   },
   {
-    question: 'Where do you travel?',
-    answer: 'Orange County, California. Availability varies by location.',
+    question: 'Where is the office?',
+    answer: `The office is at ${OFFICE_ADDRESS}.`,
   },
 ]
 
@@ -222,8 +230,8 @@ export const articles: Article[] = [
     teaser: 'Everyone starts somewhere.',
   },
   {
-    title: 'What should I expect from a mobile chiropractic visit?',
-    category: 'Mobile care',
-    teaser: 'No waiting room required.',
+    title: 'What should I expect at my first visit?',
+    category: 'First visit',
+    teaser: 'What happens in your first hour, step by step.',
   },
 ]

@@ -13,7 +13,7 @@ function Hero() {
 
       <div className="hero__content">
         <p className="hero__tagline">
-          <span>Concierge Mobile Chiropractic</span>
+          <span>Chiropractic &amp; Wellness</span>
           <span className="hero__heart" aria-hidden="true">
             ♥
           </span>
@@ -26,14 +26,14 @@ function Hero() {
         </h1>
         <div className="hero__footer">
           <p className="hero__intro">
-            Personalized, hands-on chiropractic care brought directly to you, built around your
-            body, your goals, and the life you want to get back to.
+            Personalized, hands-on chiropractic care built around your body, your goals, and the
+            life you want to get back to.
           </p>
           <Button to={BOOKING_URL} variant="light">
             Start your journey
           </Button>
         </div>
-        <p className="hero__meta">One-on-one care · 60-minute house calls · Orange County</p>
+        <p className="hero__meta">One-on-one care · 60-minute appointments · Orange County</p>
       </div>
     </section>
   )

@@ -7,7 +7,7 @@ import Faq from './pages/Faq/Faq'
 import Home from './pages/Home/Home'
 import HowItWorks from './pages/HowItWorks/HowItWorks'
 import Journal from './pages/Journal/Journal'
-import MobileExperience from './pages/MobileExperience/MobileExperience'
+import TheOffice from './pages/TheOffice/TheOffice'
 import NotFound from './pages/NotFound/NotFound'
 import Services from './pages/Services/Services'
 import WhatITreat from './pages/WhatITreat/WhatITreat'
@@ -25,7 +25,7 @@ function App() {
           <Route path="what-i-treat" element={<WhatITreat />} />
           <Route path="services" element={<Services />} />
           <Route path="how-it-works" element={<HowItWorks />} />
-          <Route path="mobile-experience" element={<MobileExperience />} />
+          <Route path="the-office" element={<TheOffice />} />
           <Route path="approach" element={<Approach />} />
           <Route path="faq" element={<Faq />} />
           <Route path="journal" element={<Journal />} />

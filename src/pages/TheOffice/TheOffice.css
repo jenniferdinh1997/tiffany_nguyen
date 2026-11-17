@@ -1,0 +1,22 @@
+/* The Office page. */
+
+.office__details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 12px 24px;
+  margin: 0;
+}
+
+.office__details dt {
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-clay);
+}
+
+.office__details dd {
+  margin: 0;
+  color: var(--color-muted);
+}

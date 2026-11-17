@@ -4,9 +4,9 @@ import './ServicesDark.css'
 
 const services = [
   {
-    name: 'Concierge Chiropractic',
-    detail: '60-minute house call',
-    text: 'A full, one-on-one chiropractic appointment brought directly to you. Your visit may include assessment, chiropractic adjustments, extensive soft tissue work, mobility work, corrective exercise, and other appropriate techniques based on what we find.',
+    name: 'One-on-One Chiropractic',
+    detail: '60-minute visit',
+    text: 'A full, one-on-one chiropractic appointment in a private office. Your visit may include assessment, chiropractic adjustments, extensive soft tissue work, mobility work, corrective exercise, and other appropriate techniques based on what we find.',
     cta: { label: 'View pricing', to: '/services' },
   },
   {

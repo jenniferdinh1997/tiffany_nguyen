@@ -1,4 +1,4 @@
-.mobile-visit {
+.office-visit {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: clamp(32px, 4vw, 48px);
@@ -7,37 +7,37 @@
   background: var(--color-white);
 }
 
-.mobile-visit__eyebrow {
+.office-visit__eyebrow {
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 
-.mobile-visit__title {
+.office-visit__title {
   margin: 14px 0 20px;
   font-family: var(--font-serif);
   font-size: clamp(2.5rem, 4.8vw, 4.25rem);
 }
 
-.mobile-visit__lead {
+.office-visit__lead {
   max-width: 30rem;
   font-size: 1.05rem;
 }
 
-.mobile-visit hr {
+.office-visit hr {
   margin: 28px 0;
   border: 0;
   border-top: 1px solid var(--color-line);
 }
 
-.mobile-visit__note {
+.office-visit__note {
   max-width: 30rem;
   margin-bottom: 20px;
   color: var(--color-muted);
 }
 
-.mobile-visit__row {
+.office-visit__row {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -46,31 +46,31 @@
   border-bottom: 1px solid var(--color-line);
 }
 
-.mobile-visit__row:last-child {
+.office-visit__row:last-child {
   border-bottom: 0;
 }
 
-.mobile-visit__row h3 {
+.office-visit__row h3 {
   margin-bottom: 6px;
   font-size: clamp(1.1rem, 1.5vw, 1.25rem);
 }
 
-.mobile-visit__row p {
+.office-visit__row p {
   color: var(--color-muted);
 }
 
-.mobile-visit__row .button {
+.office-visit__row .button {
   flex-shrink: 0;
   min-width: 120px;
 }
 
-.mobile-visit__photo {
+.office-visit__photo {
   aspect-ratio: 4 / 5;
   border-radius: 0;
 }
 
 @media (max-width: 860px) {
-  .mobile-visit {
+  .office-visit {
     grid-template-columns: 1fr;
   }
 }

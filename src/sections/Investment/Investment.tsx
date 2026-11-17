@@ -8,14 +8,14 @@ function Investment() {
       <p className="investment__eyebrow">Investment</p>
       <h2 className="investment__title">Your time matters. So does mine.</h2>
       <p className="investment__text">
-        Kör is a private-pay concierge practice designed around unrushed, one-on-one care.
+        Kör is a private-pay practice designed around unrushed, one-on-one care.
       </p>
 
       <div className="investment__divider" aria-hidden="true">
         <span>♥</span>
       </div>
 
-      <h3 className="investment__visit">60-minute mobile chiropractic visit</h3>
+      <h3 className="investment__visit">60-minute chiropractic visit</h3>
       {/* TODO: set the visit price. */}
       <p className="investment__price">$XXX</p>
       {/* TODO: confirm HSA/FSA wording. */}

@@ -2,9 +2,10 @@ import Button from '../../components/Button/Button'
 import FinalCta from '../../components/FinalCta/FinalCta'
 import PageHeader from '../../components/PageHeader/PageHeader'
 import StepList from '../../components/StepList/StepList'
-import './MobileExperience.css'
+import { MAPS_URL, OFFICE_ADDRESS, OFFICE_HOURS, OFFICE_PARKING, type Step } from '../../content/site'
+import './TheOffice.css'
 
-const houseCallSteps = [
+const visitSteps: Step[] = [
   {
     number: '1',
     name: 'Book',
@@ -13,9 +14,9 @@ const houseCallSteps = [
   },
   {
     number: '2',
-    name: 'I come to you',
-    title: 'I arrive at your home.',
-    text: "I'll arrive at your home with what I need for your appointment.",
+    name: 'Arrive',
+    title: 'Come to the office.',
+    text: 'Arrive a few minutes early, in something you can comfortably move in.',
   },
   {
     number: '3',
@@ -37,14 +38,11 @@ const houseCallSteps = [
   },
 ]
 
-function MobileExperience() {
+function TheOffice() {
   return (
     <>
-      <PageHeader eyebrow="The mobile experience" title="Your chiropractor comes to you.">
-        <p>
-          Concierge chiropractic care was created for people who want more from their healthcare
-          experience.
-        </p>
+      <PageHeader eyebrow="Visit the office" title="Unrushed care, one person at a time.">
+        <p>Kör was created for people who want more from their healthcare experience.</p>
         <p className="pull-quote">
           More time.
           <br />
@@ -57,22 +55,28 @@ function MobileExperience() {
       </PageHeader>
 
       <section className="section section--sand">
-        <p className="eyebrow">What your house call looks like</p>
-        <StepList steps={houseCallSteps} />
+        <p className="eyebrow">What your visit looks like</p>
+        <StepList steps={visitSteps} />
       </section>
 
       <section className="section">
         <div className="split">
           <div>
-            <p className="eyebrow">Service area</p>
+            <p className="eyebrow">Location</p>
             <h2 className="heading">Orange County, California</h2>
-            <div className="prose prose--lead">
-              <p>House-call availability depends on your location and scheduling.</p>
-              <p>Not sure if you&rsquo;re within the service area?</p>
-            </div>
+            <dl className="office__details">
+              <dt>Address</dt>
+              <dd>{OFFICE_ADDRESS}</dd>
+              <dt>Hours</dt>
+              <dd>{OFFICE_HOURS}</dd>
+              <dt>Parking</dt>
+              <dd>{OFFICE_PARKING}</dd>
+            </dl>
           </div>
           <div>
-            <Button to="/contact#question">Check your address</Button>
+            <Button to={MAPS_URL ?? '/contact#question'}>
+              {MAPS_URL ? 'Get directions' : 'Ask a question'}
+            </Button>
           </div>
         </div>
       </section>
@@ -85,4 +89,4 @@ function MobileExperience() {
   )
 }
 
-export default MobileExperience
+export default TheOffice

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { INSTAGRAM_HANDLE, footerLinks } from '../../content/site'
+import { INSTAGRAM_HANDLE, OFFICE_ADDRESS, footerLinks } from '../../content/site'
 import './Footer.css'
 
 function Footer() {
@@ -30,7 +30,8 @@ function Footer() {
         </a>
         <p>↳ @{INSTAGRAM_HANDLE}</p>
         <p>↳ Dr. Tiffany Nguyen, DC</p>
-        <p>↳ Concierge Mobile Chiropractic · Orange County, CA</p>
+        <p>↳ Chiropractic &amp; Wellness</p>
+        <p>↳ {OFFICE_ADDRESS}</p>
       </div>
     </footer>
   )
