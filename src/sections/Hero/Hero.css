@@ -11,7 +11,8 @@
   color: var(--color-cream);
   /* Warm gradient shows until the real photo is added. */
   background:
-    linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.3), transparent 22%, transparent 45%, rgb(var(--shadow-rgb) / 0.5)),
+    /* Darker toward the bottom on small screens, where the text sits over the photo. */
+    linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.3), transparent 22%, rgb(var(--shadow-rgb) / 0.3) 42%, rgb(var(--shadow-rgb) / 0.7)),
     var(--hero-image) center 35% / cover no-repeat,
     linear-gradient(135deg, var(--brand-muskwood-dark), var(--brand-muskwood) 45%, var(--brand-cloth));
 }
