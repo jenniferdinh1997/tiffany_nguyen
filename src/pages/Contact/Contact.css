@@ -7,7 +7,7 @@
   background:
     linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.15), rgb(var(--shadow-rgb) / 0.6)),
     url('/images/inquire.jpg') center / cover,
-    linear-gradient(160deg, var(--brand-turquoise-darkest), var(--brand-turquoise));
+    linear-gradient(160deg, var(--sage-darkest), var(--sage));
   color: var(--color-cream);
   text-align: center;
 }
@@ -27,6 +27,7 @@
 }
 
 .inquire__text {
+  margin-top: 20px;
   color: rgb(var(--cream-rgb) / 0.9);
 }
 

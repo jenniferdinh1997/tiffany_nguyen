@@ -37,11 +37,11 @@
 }
 
 .testimonials__card:nth-child(3n) {
-  background: var(--brand-cloth);
+  background: var(--beige);
 }
 
 .testimonials__card:nth-child(3n) figcaption {
-  color: var(--neutral-muted-strong);
+  color: var(--grey-dark);
 }
 
 .testimonials__card blockquote {

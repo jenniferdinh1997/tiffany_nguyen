@@ -28,7 +28,7 @@
   font-family: var(--font-serif);
   font-size: clamp(1.5rem, 2.2vw, 1.9rem);
   font-style: italic;
-  color: var(--brand-lotso-bear);
+  color: var(--sage-deep);
 }
 
 .approach__intro,
@@ -53,7 +53,7 @@
 .approach__list li::before {
   content: '♥';
   font-size: 0.7rem;
-  color: var(--brand-muskwood);
+  color: var(--sage);
 }
 
 .approach__body {

@@ -2,7 +2,8 @@
   display: grid;
   justify-items: center;
   padding: clamp(64px, 8vw, 112px) var(--page-gutter);
-  background: var(--brand-warm-gold-tint); /* Warm Gold tint */
+  background: var(--color-cream);
+  border-top: 1px solid var(--color-line);
   text-align: center;
 }
 
@@ -31,7 +32,7 @@
 .envelope__back {
   position: absolute;
   inset: 0;
-  background: var(--brand-muskwood);
+  background: var(--sage);
   clip-path: polygon(50% 0, 100% 36%, 100% 100%, 0 100%, 0 36%);
   border-radius: 8px;
 }
@@ -46,7 +47,7 @@
   width: 100px;
   height: 118px;
   border-radius: 6px;
-  background: linear-gradient(to bottom, var(--color-white) 55%, var(--brand-warm-gold));
+  background: linear-gradient(to bottom, var(--color-white) 55%, var(--beige));
   box-shadow: 0 6px 14px rgb(var(--shadow-rgb) / 0.2);
   transform: translateX(-50%);
   animation: envelope-peek 3s ease-in-out infinite alternate;
@@ -71,7 +72,7 @@
   place-items: center;
   height: 92px;
   border-radius: 8px;
-  background: var(--brand-lotso-bear);
+  background: var(--sage-deep);
   color: rgb(var(--white-rgb) / 0.3);
   font-family: var(--font-serif);
   font-size: 2rem;

@@ -21,7 +21,7 @@
   font-family: var(--font-serif);
   font-size: clamp(2.5rem, 5vw, 4.25rem);
   text-align: center;
-  color: var(--brand-lotso-bear);
+  color: var(--sage-deep);
 }
 
 .right-place__body {
@@ -37,8 +37,8 @@
 
 .marquee {
   padding: 28px 0;
-  background: var(--brand-calla);
-  color: var(--brand-verdant-deep);
+  background: var(--sage-light);
+  color: var(--sage-deep);
 }
 
 .marquee__label {
