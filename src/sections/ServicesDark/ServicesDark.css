@@ -1,6 +1,6 @@
 .services-dark {
   padding: clamp(64px, 8vw, 112px) var(--page-gutter);
-  background: var(--color-black);
+  background: var(--color-dark-section);
   color: var(--color-cream);
 }
 
