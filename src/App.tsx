@@ -6,7 +6,6 @@ import Contact from './pages/Contact/Contact'
 import Faq from './pages/Faq/Faq'
 import Home from './pages/Home/Home'
 import HowItWorks from './pages/HowItWorks/HowItWorks'
-import Journal from './pages/Journal/Journal'
 import TheOffice from './pages/TheOffice/TheOffice'
 import NotFound from './pages/NotFound/NotFound'
 import Services from './pages/Services/Services'
@@ -28,7 +27,6 @@ function App() {
           <Route path="the-office" element={<TheOffice />} />
           <Route path="approach" element={<Approach />} />
           <Route path="faq" element={<Faq />} />
-          <Route path="journal" element={<Journal />} />
           <Route path="contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>

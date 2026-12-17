@@ -5,7 +5,6 @@ import Credentials from '../../sections/Credentials/Credentials'
 import FaqSection from '../../sections/FaqSection/FaqSection'
 import Hero from '../../sections/Hero/Hero'
 import Investment from '../../sections/Investment/Investment'
-import JournalSection from '../../sections/JournalSection/JournalSection'
 import MeetDoctor from '../../sections/MeetDoctor/MeetDoctor'
 import OfficeVisit from '../../sections/OfficeVisit/OfficeVisit'
 import Press from '../../sections/Press/Press'
@@ -31,7 +30,6 @@ function Home() {
       <Credentials />
       <Testimonials />
       <FaqSection />
-      <JournalSection />
       <NewsletterSignup />
       <FinalCta>
         <p>You don&rsquo;t need to know exactly what&rsquo;s wrong before reaching out.</p>

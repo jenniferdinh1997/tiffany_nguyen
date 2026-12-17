@@ -1,7 +1,8 @@
-import { REVIEWS_URL, testimonials } from '../../content/site'
 import Button from '../../components/Button/Button'
+import { REVIEWS_URL, testimonials } from '../../content/site'
 import './Testimonials.css'
 
+// Patient testimonials, each shown as a postage stamp on the deep green.
 function Testimonials() {
   return (
     <section className="testimonials">
@@ -9,17 +10,19 @@ function Testimonials() {
       <h2 className="testimonials__title">
         People who feel like <em>themselves again.</em>
       </h2>
-      <div className="testimonials__grid">
+      <ul className="testimonials__stamps">
         {testimonials.map((item, i) => (
-          <figure key={i} className="testimonials__card">
-            <blockquote>{item.quote}</blockquote>
-            <figcaption>{item.author}</figcaption>
-          </figure>
+          <li key={i} className="stamp">
+            <figure className="stamp__inner">
+              <blockquote className="stamp__quote">{item.quote}</blockquote>
+              <figcaption className="stamp__author">{item.author}</figcaption>
+            </figure>
+          </li>
         ))}
-      </div>
+      </ul>
       {REVIEWS_URL && (
         <div className="testimonials__more">
-          <Button to={REVIEWS_URL} variant="outline">
+          <Button to={REVIEWS_URL} variant="light">
             Read more reviews
           </Button>
         </div>

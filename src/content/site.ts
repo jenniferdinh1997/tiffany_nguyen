@@ -34,17 +34,11 @@ export interface Faq {
   answer: string
 }
 
-export interface Article {
-  title: string
-  category: string
-  teaser: string
-}
-
 // Where every "Book" button goes. Swap for your online booking link (e.g. Jane) when ready.
 export const BOOKING_URL = '/contact#book'
 
-// Link for "Read the feature" buttons. Swap for the VoyageLA article URL.
-export const FEATURE_URL = '/journal'
+// Link to the VoyageLA article. The "Read the feature" link stays hidden until this is set.
+export const FEATURE_URL: string | null = null
 
 // Link for "Read more reviews" (e.g. your Google reviews page). The button stays hidden until set.
 export const REVIEWS_URL: string | null = null
@@ -64,7 +58,6 @@ export const navLinks: NavItem[] = [
   { label: 'How It Works', to: '/how-it-works' },
   { label: 'What I Treat', to: '/what-i-treat' },
   { label: 'FAQ', to: '/faq' },
-  { label: 'Journal', to: '/journal' },
 ]
 
 export const footerLinks: NavItem[] = [
@@ -74,7 +67,6 @@ export const footerLinks: NavItem[] = [
   { label: 'How It Works', to: '/how-it-works' },
   { label: 'What I Treat', to: '/what-i-treat' },
   { label: 'The Office', to: '/the-office' },
-  { label: 'Journal', to: '/journal' },
   { label: 'FAQ', to: '/faq' },
   { label: 'Contact', to: '/contact' },
 ]
@@ -213,25 +205,3 @@ export const extraFaqs: Faq[] = [
   },
 ]
 
-export const articles: Article[] = [
-  {
-    title: 'Why does my pain keep coming back?',
-    category: 'Pain + recovery',
-    teaser: "Sometimes the painful area isn't the whole story.",
-  },
-  {
-    title: 'What actually happens during a chiropractic adjustment?',
-    category: 'Chiropractic 101',
-    teaser: "Let's take the mystery out of chiropractic care.",
-  },
-  {
-    title: "You don't have to be an athlete to start strength training",
-    category: 'Strength',
-    teaser: 'Everyone starts somewhere.',
-  },
-  {
-    title: 'What should I expect at my first visit?',
-    category: 'First visit',
-    teaser: 'What happens in your first hour, step by step.',
-  },
-]

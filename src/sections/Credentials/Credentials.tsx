@@ -1,20 +1,19 @@
 import { credentials } from '../../content/site'
 import './Credentials.css'
 
+// Education and certifications, shown as a row of cards.
 function Credentials() {
   return (
-    <section className="credentials-stamps">
-      <p className="credentials-stamps__eyebrow">Education + certifications</p>
-      <h2 className="credentials-stamps__title">
+    <section className="credentials">
+      <p className="credentials__eyebrow">Education + certifications</p>
+      <h2 className="credentials__title">
         Always learning. <em>Always evolving.</em>
       </h2>
-      <ul className="credentials-stamps__list">
+      <ul className="credentials__grid">
         {credentials.map((item) => (
-          <li key={item.title} className="stamp">
-            <div className="stamp__inner">
-              <span className="stamp__title">{item.title}</span>
-              {item.detail && <span className="stamp__detail">{item.detail}</span>}
-            </div>
+          <li key={item.title} className="credentials__card">
+            <h3 className="credentials__name">{item.title}</h3>
+            {item.detail && <p className="credentials__detail">{item.detail}</p>}
           </li>
         ))}
       </ul>

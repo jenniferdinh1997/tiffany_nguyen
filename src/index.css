@@ -75,9 +75,7 @@ h2 em {
 .footer__sub,
 .footer__social,
 .faq__question,
-.articles__meta,
 .marquee__label,
-.journal-hero__eyebrow,
 .inquire__eyebrow,
 .meet__eyebrow,
 .approach__eyebrow,
@@ -85,13 +83,14 @@ h2 em {
 .services-dark__eyebrow,
 .services-dark__detail,
 .investment__eyebrow,
-.credentials-stamps__eyebrow,
+.credentials__eyebrow,
+.credentials__detail,
 .testimonials__eyebrow,
 .newsletter__eyebrow,
 .final-cta__eyebrow,
 .timeline__eyebrow,
 .right-place__eyebrow,
-.stamp__detail {
+.stamp__author {
   font-family: var(--font-label);
 }
 

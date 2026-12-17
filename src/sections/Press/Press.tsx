@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { FEATURE_URL } from '../../content/site'
 import './Press.css'
 
@@ -15,9 +14,11 @@ function Press() {
       <div className="press__text">
         <p className="press__label">As Seen In</p>
         <p className="press__name">VoyageLA</p>
-        <Link to={FEATURE_URL} className="press__link">
-          Read the feature
-        </Link>
+        {FEATURE_URL && (
+          <a href={FEATURE_URL} className="press__link" target="_blank" rel="noreferrer">
+            Read the feature
+          </a>
+        )}
       </div>
     </section>
   )
