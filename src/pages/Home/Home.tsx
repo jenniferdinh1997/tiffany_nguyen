@@ -7,7 +7,6 @@ import Hero from '../../sections/Hero/Hero'
 import Investment from '../../sections/Investment/Investment'
 import MeetDoctor from '../../sections/MeetDoctor/MeetDoctor'
 import OfficeVisit from '../../sections/OfficeVisit/OfficeVisit'
-import Press from '../../sections/Press/Press'
 import RightPlace from '../../sections/RightPlace/RightPlace'
 import ServicesDark from '../../sections/ServicesDark/ServicesDark'
 import Testimonials from '../../sections/Testimonials/Testimonials'
@@ -19,7 +18,6 @@ function Home() {
   return (
     <>
       <Hero />
-      <Press />
       <RightPlace />
       <MeetDoctor />
       <Approach />

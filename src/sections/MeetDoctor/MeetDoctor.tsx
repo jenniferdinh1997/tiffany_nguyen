@@ -1,5 +1,6 @@
 import Button from '../../components/Button/Button'
 import Photo from '../../components/Photo/Photo'
+import PressFeature from '../../components/PressFeature/PressFeature'
 import './MeetDoctor.css'
 
 function MeetDoctor() {
@@ -35,6 +36,7 @@ function MeetDoctor() {
       <Button to="/about" variant="outline">
         Meet Dr. Tiffany
       </Button>
+      <PressFeature />
     </section>
   )
 }

@@ -37,8 +37,9 @@ export interface Faq {
 // Where every "Book" button goes. Swap for your online booking link (e.g. Jane) when ready.
 export const BOOKING_URL = '/contact#book'
 
-// Link to the VoyageLA article. The "Read the feature" link stays hidden until this is set.
-export const FEATURE_URL: string | null = null
+// Link to the VoyageLA article.
+export const FEATURE_URL: string | null =
+  'https://voyagela.com/interview/conversations-with-dr-tiffany-nguyen-dc/'
 
 // Link for "Read more reviews" (e.g. your Google reviews page). The button stays hidden until set.
 export const REVIEWS_URL: string | null = null
