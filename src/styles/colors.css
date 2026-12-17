@@ -21,12 +21,12 @@
 :root {
   /* 1. Emerald
      Deep and darkest shades keep text readable (at least 4.5:1 contrast). */
-  --emerald: #0B4A1E; /* rich forest emerald, the signature green */
-  --emerald-soft: #1E6B34; /* a touch lighter, for depth in gradients */
-  --emerald-light: #CFE3D4;
-  --emerald-pale: #EEF6F0;
-  --emerald-deep: #0B4A1E; /* headings and text on light backgrounds */
-  --emerald-darkest: #052E10;
+  --emerald: #031F05; /* deep forest green, the signature green */
+  --emerald-soft: #1A4220; /* a touch lighter, for depth in gradients */
+  --emerald-light: #D4DFD2;
+  --emerald-pale: #F0F4EE;
+  --emerald-deep: #031F05; /* headings and text on light backgrounds */
+  --emerald-darkest: #021504;
 
   /* 2. Beige */
   --beige: #E6DACA;
@@ -52,7 +52,7 @@
   --ink-rgb: 28 25 23;
   --black-rgb: 11 11 11;
   --shadow-rgb: 0 0 0;
-  --emerald-darkest-rgb: 5 46 16;
+  --emerald-darkest-rgb: 2 21 4;
   --brown-rgb: 74 48 38;
 
   /* 6. Site roles */
