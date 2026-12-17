@@ -7,7 +7,7 @@
   background:
     linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.1), rgb(var(--shadow-rgb) / 0.55)),
     url('/images/journal.jpg') center / cover,
-    linear-gradient(160deg, var(--sage-darkest), var(--sage));
+    linear-gradient(160deg, var(--emerald-darkest), var(--emerald));
   color: var(--color-cream);
   text-align: center;
 }

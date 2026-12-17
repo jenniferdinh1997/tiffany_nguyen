@@ -28,7 +28,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-statement);
   font-style: italic;
-  color: var(--sage-deep);
+  color: var(--emerald-deep);
 }
 
 .approach__intro,
@@ -53,7 +53,7 @@
 .approach__list li::before {
   content: '♥';
   font-size: 0.7rem;
-  color: var(--sage);
+  color: var(--emerald);
 }
 
 .approach__body {

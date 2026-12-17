@@ -21,7 +21,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-h2);
   text-align: center;
-  color: var(--sage-deep);
+  color: var(--emerald-deep);
 }
 
 .right-place__body {
@@ -36,8 +36,8 @@
 
 .marquee {
   padding: 28px 0;
-  background: var(--sage-light);
-  color: var(--sage-deep);
+  background: var(--emerald-light);
+  color: var(--emerald-deep);
 }
 
 .marquee__label {

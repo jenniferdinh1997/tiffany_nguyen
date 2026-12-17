@@ -20,7 +20,7 @@
 .timeline__title {
   font-family: var(--font-serif);
   font-size: var(--text-h2);
-  color: var(--sage-deep);
+  color: var(--emerald-deep);
 }
 
 .timeline__list {
@@ -39,7 +39,7 @@
   bottom: 0;
   left: 50%;
   width: 1px;
-  background: var(--sage-light);
+  background: var(--emerald-light);
 }
 
 .timeline__step {
@@ -86,7 +86,7 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 1px solid var(--sage-deep);
+  border: 1px solid var(--emerald-deep);
   border-radius: 50%;
   background: var(--color-blush);
   color: var(--color-ink);
@@ -105,7 +105,7 @@
 .timeline__name {
   font-size: var(--text-h3);
   font-weight: var(--weight-bold);
-  color: var(--sage-deep);
+  color: var(--emerald-deep);
 }
 
 .timeline__step-title {

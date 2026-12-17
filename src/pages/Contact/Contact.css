@@ -7,7 +7,7 @@
   background:
     linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.15), rgb(var(--shadow-rgb) / 0.6)),
     url('/images/inquire.jpg') center / cover,
-    linear-gradient(160deg, var(--sage-darkest), var(--sage));
+    linear-gradient(160deg, var(--emerald-darkest), var(--emerald));
   color: var(--color-cream);
   text-align: center;
 }

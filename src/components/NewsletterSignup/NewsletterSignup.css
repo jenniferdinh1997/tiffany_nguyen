@@ -32,7 +32,7 @@
 .envelope__back {
   position: absolute;
   inset: 0;
-  background: var(--sage);
+  background: var(--emerald);
   clip-path: polygon(50% 0, 100% 36%, 100% 100%, 0 100%, 0 36%);
   border-radius: 8px;
 }
@@ -72,7 +72,7 @@
   place-items: center;
   height: 92px;
   border-radius: 8px;
-  background: var(--sage-deep);
+  background: var(--emerald-deep);
   color: rgb(var(--white-rgb) / 0.3);
   font-family: var(--font-serif);
   font-size: 2rem;
