@@ -17,8 +17,8 @@
 .photo__label {
   position: absolute;
   inset: auto 16px 16px;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+  font-size: var(--text-label);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: rgb(var(--cream-rgb) / 0.85);
 }

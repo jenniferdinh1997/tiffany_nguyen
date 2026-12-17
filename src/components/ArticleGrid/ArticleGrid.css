@@ -12,7 +12,7 @@
 }
 
 .articles__title {
-  font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+  font-size: var(--text-h4);
 }
 
 .articles__teaser {
@@ -25,9 +25,9 @@
   justify-content: space-between;
   padding-top: 16px;
   border-top: 1px solid var(--color-line);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 

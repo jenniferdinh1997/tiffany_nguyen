@@ -1,0 +1,49 @@
+/*
+  Kör Body typography
+  -------------------
+  The single source of truth for fonts, sizes, weights and spacing.
+  Components use these variables instead of their own sizes, so the same kind
+  of text always looks the same everywhere on the site.
+
+  Fonts
+    Instrument Serif  headlines (display, H1, H2) and italic statement accents
+    Absans            body text and paragraphs, regular only (DM Sans stands in for now)
+    Montserrat        buttons, labels, H3 and H4, semibold
+    Playfair Display  backup display font, not currently used
+*/
+
+:root {
+  /* Font families */
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
+  --font-label: 'Montserrat', system-ui, sans-serif;
+  --font-backup: 'Playfair Display', Georgia, serif;
+
+  /* Type scale */
+  --text-display: clamp(3.5rem, 9vw, 9rem); /* hero headline, JOURNAL, INQUIRE */
+  --text-h1: clamp(2.75rem, 6vw, 5.5rem); /* page titles, big section titles, price */
+  --text-h2: clamp(2.25rem, 4.4vw, 4rem); /* section headlines */
+  --text-h2-sm: clamp(1.75rem, 3vw, 2.5rem); /* smaller section headlines */
+  --text-statement: clamp(1.4rem, 2.2vw, 1.9rem); /* serif statements, quotes, italic accents */
+  --text-h3: clamp(1.25rem, 1.8vw, 1.5rem); /* Montserrat subheads: step and service names */
+  --text-h4: 1.05rem; /* Montserrat card titles, FAQ questions, footer menu */
+  --text-lead: 1.125rem; /* intro paragraphs */
+  --text-body: 1rem; /* paragraphs */
+  --text-small: 0.875rem; /* captions, notes, menu links */
+  --text-label: 0.75rem; /* uppercase labels and buttons */
+
+  /* Weights */
+  --weight-regular: 400;
+  --weight-semibold: 600; /* Montserrat labels, buttons, H3, H4 */
+  --weight-bold: 700; /* Montserrat emphasis, e.g. "As Seen In" */
+
+  /* Letter spacing */
+  --tracking-label: 0.16em; /* uppercase labels and buttons */
+  --tracking-tight: -0.02em; /* large serif headlines */
+
+  /* Line height */
+  --leading-display: 0.95;
+  --leading-heading: 1.05;
+  --leading-snug: 1.25;
+  --leading-body: 1.7;
+}

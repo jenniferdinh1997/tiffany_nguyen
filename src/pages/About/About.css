@@ -4,7 +4,7 @@
 
 .about__belong {
   font-family: var(--font-serif);
-  font-size: clamp(2.75rem, 7vw, 6.5rem);
+  font-size: var(--text-h1);
 }
 
 @media (max-width: 600px) {

@@ -5,9 +5,9 @@
 }
 
 .testimonials__eyebrow {
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
@@ -15,7 +15,7 @@
   max-width: 16ch;
   margin: 12px auto clamp(32px, 5vw, 56px);
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 4.8vw, 4rem);
+  font-size: var(--text-h2);
 }
 
 .testimonials__grid {
@@ -47,12 +47,12 @@
 .testimonials__card blockquote {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.4rem, 2vw, 1.7rem);
-  line-height: 1.35;
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
 }
 
 .testimonials__card figcaption {
-  font-size: 0.85rem;
+  font-size: var(--text-small);
   color: var(--color-muted);
 }
 

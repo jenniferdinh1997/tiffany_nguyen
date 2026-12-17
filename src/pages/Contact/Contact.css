@@ -13,16 +13,16 @@
 }
 
 .inquire__eyebrow {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
 .inquire__title {
   font-family: var(--font-serif);
-  font-size: clamp(4rem, 12vw, 9rem);
-  line-height: 1;
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
   text-transform: uppercase;
 }
 
@@ -39,7 +39,7 @@
 
 .contact__title {
   font-family: var(--font-serif);
-  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-size: var(--text-h2);
 }
 
 .contact__intro {
@@ -57,7 +57,7 @@
 .contact__form label {
   display: grid;
   gap: 6px;
-  font-size: 0.85rem;
+  font-size: var(--text-small);
 }
 
 .contact__full {
@@ -73,7 +73,7 @@
   background: transparent;
   color: var(--color-cream);
   font: inherit;
-  font-size: 1rem;
+  font-size: var(--text-body);
 }
 
 .contact__form textarea {

@@ -1,13 +1,5 @@
 :root {
-  /* Brand type
-     Instrument Serif: headlines (H1, H2), italic for single accent words
-     Absans: body text and paragraphs, regular only
-     Montserrat: buttons, labels, H3 and H4, semibold or bold
-     Playfair Display: backup display font, not currently used */
-  --font-serif: 'Instrument Serif', Georgia, serif;
-  --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
-  --font-label: 'Montserrat', system-ui, sans-serif;
-  --font-backup: 'Playfair Display', Georgia, serif;
+  /* Fonts and text sizes live in styles/typography.css; colors in styles/colors.css. */
   --page-gutter: clamp(16px, 12.5vw, 250px);
   --section-space: clamp(72px, 11vw, 160px);
 }
@@ -27,8 +19,8 @@ body {
   background: var(--color-cream);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -45,6 +37,7 @@ a {
 h1,
 h2,
 h3,
+h4,
 p {
   margin: 0;
 }
@@ -52,17 +45,17 @@ p {
 h1,
 h2 {
   font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: -0.01em;
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-tight);
   text-wrap: balance;
 }
 
 h3,
 h4 {
   font-family: var(--font-label);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
   text-wrap: balance;
 }
 
@@ -160,9 +153,9 @@ h2 em {
 
 .eyebrow {
   margin-bottom: 20px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-clay);
 }
@@ -173,11 +166,11 @@ h2 em {
 
 .heading {
   margin-bottom: 28px;
-  font-size: clamp(2.5rem, 5.2vw, 4.75rem);
+  font-size: var(--text-h2);
 }
 
 .heading--sm {
-  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-size: var(--text-h2-sm);
 }
 
 .prose {
@@ -192,13 +185,13 @@ h2 em {
 }
 
 .prose--lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
 }
 
 .pull-quote {
   font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
-  line-height: 1.2;
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
   color: var(--color-ink);
 }
 
@@ -219,9 +212,9 @@ h2 em {
   background: var(--color-ink);
   color: var(--color-cream);
   font: inherit;
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   cursor: pointer;
   transition:
@@ -276,9 +269,9 @@ h2 em {
 }
 
 .text-link {
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   border-bottom: 1px solid currentColor;
   padding-bottom: 2px;
@@ -307,7 +300,7 @@ h2 em {
 }
 
 .card h3 {
-  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  font-size: var(--text-h4);
 }
 
 .card p {
@@ -315,9 +308,9 @@ h2 em {
 }
 
 .card__label {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-clay);
 }

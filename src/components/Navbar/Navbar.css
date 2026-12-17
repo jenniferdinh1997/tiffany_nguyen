@@ -18,15 +18,15 @@
 
 .navbar__brand {
   font-family: var(--font-serif);
-  font-size: clamp(1.75rem, 2.2vw, 2.4rem);
-  line-height: 1;
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
 }
 
 .navbar__menu {
   display: flex;
   align-items: center;
   gap: 26px;
-  font-size: 0.95rem;
+  font-size: var(--text-small);
 }
 
 .navbar__menu a {

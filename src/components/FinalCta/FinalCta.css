@@ -28,17 +28,17 @@
 }
 
 .final-cta__eyebrow {
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: rgb(var(--cream-rgb) / 0.7);
 }
 
 .final-cta__title {
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
-  line-height: 1;
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
   text-transform: uppercase;
 }
 
@@ -53,6 +53,6 @@
 }
 
 .final-cta__alt {
-  font-size: 0.9rem;
+  font-size: var(--text-small);
   color: rgb(var(--cream-rgb) / 0.8);
 }

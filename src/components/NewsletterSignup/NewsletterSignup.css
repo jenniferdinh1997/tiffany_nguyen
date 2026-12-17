@@ -8,16 +8,16 @@
 }
 
 .newsletter__eyebrow {
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
 .newsletter__title {
   margin: 12px 0 40px;
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-size: var(--text-h2);
 }
 
 /* ---------- Envelope illustration ---------- */
@@ -60,9 +60,9 @@
 
 .envelope__card-mono {
   font-family: var(--font-label);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-bold);
+  letter-spacing: var(--tracking-label);
 }
 
 .envelope__front {

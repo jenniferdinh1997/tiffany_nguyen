@@ -2,5 +2,5 @@
 
 .services__list {
   margin-top: 20px;
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
 }

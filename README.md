@@ -17,5 +17,6 @@ npm run lint       # lint
 - `src/components/<Component>/` holds shared pieces like the navbar, footer and buttons
 - `src/content/site.ts` holds shared copy: FAQ answers, steps, links, credentials
 - `src/styles/colors.css` holds every brand color; no other file uses hex codes
+- `src/styles/typography.css` holds fonts, the type scale, weights and spacing; no other file sets its own font sizes
 - `src/index.css` holds shared base styles: type, buttons, cards and layout
 - `public/images/` holds photos

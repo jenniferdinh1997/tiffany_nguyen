@@ -7,9 +7,9 @@
   justify-content: space-between;
   gap: 24px;
   padding: 18px 0;
-  font-size: 0.98rem;
-  font-weight: 600;
-  line-height: 1.4;
+  font-size: var(--text-h4);
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
   cursor: pointer;
   list-style: none;
 }

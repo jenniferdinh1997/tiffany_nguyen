@@ -13,16 +13,16 @@
 }
 
 .journal-hero__eyebrow {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
 }
 
 .journal-hero__title {
   font-family: var(--font-serif);
-  font-size: clamp(4rem, 13vw, 10rem);
-  line-height: 1;
+  font-size: var(--text-display);
+  line-height: var(--leading-display);
   text-transform: uppercase;
 }
 
