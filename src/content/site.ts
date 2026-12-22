@@ -1,6 +1,6 @@
 // Shared copy and settings used across multiple pages.
 // Edit the words here and every page that uses them updates.
-// Copy follows the Kör Body Website Copy Guide. Bracketed text is a placeholder to finalize.
+// Copy follows the Kör Body Website Copy Guide (revised). Bracketed text is a placeholder to confirm.
 
 export interface NavItem {
   label: string
@@ -35,16 +35,16 @@ export interface Faq {
   answer: string
 }
 
-export interface Service {
+export interface Pillar {
   name: string
-  summary: string
-  description: string
-  duration: string
-  investment: string
-  cta: string
+  text: string
+  photo?: PhotoInfo
 }
 
-// Where every "Book" button goes. Swap for the JaneApp booking link when it is live.
+// The main call to action, used on every booking button.
+export const BOOK_LABEL = 'Book Your Experience'
+
+// Where every booking button goes. Swap for the confirmed JaneApp booking link.
 export const BOOKING_URL = '/contact#book'
 
 // Link to the VoyageLA article.
@@ -55,6 +55,7 @@ export const FEATURE_URL: string | null =
 export const REVIEWS_URL: string | null = null
 
 export const INSTAGRAM_HANDLE = 'thechiropractiff'
+export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`
 
 // Location and contact details. Replace the bracketed placeholders once they are verified.
 export const PRACTICE_NAME = 'Kör Body Chiropractic & Wellness'
@@ -68,98 +69,165 @@ export const MAPS_URL: string | null = null
 
 export const navLinks: NavItem[] = [
   { label: 'About', to: '/about' },
-  { label: 'Services & Pricing', to: '/services' },
-  { label: 'What to Expect', to: '/what-to-expect' },
-  { label: 'FAQ', to: '/faq' },
+  { label: 'Our Care', to: '/our-care' },
+  { label: 'New Patients', to: '/new-patients' },
   { label: 'Contact', to: '/contact' },
 ]
 
 export const footerLinks: NavItem[] = [{ label: 'Home', to: '/' }, ...navLinks]
 
-export const services: Service[] = [
-  {
-    name: 'Initial chiropractic visit',
-    summary:
-      "Let's get to know your history, your movement and your goals. We'll assess and discuss a plan that makes sense for you.",
-    description:
-      "Your first visit is about understanding the bigger picture. We'll talk about your health history, what you're experiencing and what you want to get back to doing. I'll perform an appropriate assessment, explain my findings and discuss a care plan. Treatment may begin when appropriate.",
-    duration: '[Confirmed time]',
-    investment: '[Confirmed fee]',
-    cta: 'Book an initial visit',
-  },
-  {
-    name: 'Follow-up chiropractic visit',
-    summary:
-      "We'll check in on your progress, adapt hands-on care and build on movement strategies as appropriate.",
-    description:
-      "We'll revisit how you're feeling and moving, check your progress and tailor hands-on care and movement work as appropriate. Your plan should evolve with you.",
-    duration: '[Confirmed time]',
-    investment: '[Confirmed fee]',
-    cta: 'Book a follow-up visit',
-  },
-  {
-    name: 'Prenatal & postpartum care',
-    summary: 'Individualized care that considers your changing body, comfort and goals.',
-    description:
-      "Thoughtful, individualized chiropractic care during pregnancy and postpartum, with consideration for your comfort, stage of pregnancy or recovery, preferences and goals. We'll discuss whether care is appropriate for you.",
-    duration: '[Confirmed time]',
-    investment: '[Confirmed fee or applicable visit type]',
-    cta: 'Explore availability',
-  },
-]
-
-export const firstVisitSteps: Step[] = [
+// "Care that takes the time to understand you." The one-on-one patient experience.
+export const careSteps: Step[] = [
   {
     number: '01',
-    name: 'Connect',
-    title: 'We start with a conversation.',
-    text: "I want to know your history, how you're feeling, what your day-to-day looks like and what you want to get back to doing.",
+    name: 'Listen',
+    title: 'We start by listening.',
+    text: 'We take the time to understand your concerns, lifestyle, health history and personal goals.',
   },
   {
     number: '02',
-    name: 'Clarity',
-    title: 'We assess together.',
+    name: 'Understand',
+    title: 'We look at the whole picture.',
     photo: {
       src: '/images/low-back-adjustment.webp',
       alt: "Dr. Tiffany assessing a patient's lower back",
     },
-    text: "We'll complete an appropriate assessment and talk about what we find, what may be contributing to your symptoms and whether additional evaluation is needed.",
+    text: 'Through an individualized assessment, we explore factors that may be contributing to your symptoms or movement limitations and discuss our findings with you.',
   },
   {
     number: '03',
-    name: 'Cultivate',
-    title: 'We create a plan together.',
-    text: 'We’ll discuss options and create a plan together. I want you to understand what I recommend and why. You always have a say in your care.',
+    name: 'Care',
+    title: 'Care tailored to you.',
+    photo: {
+      src: '/images/muscle-scraping.webp',
+      alt: "Instrument-assisted soft tissue work on a patient's lower back",
+    },
+    text: 'We tailor treatment to your needs, combining appropriate hands-on techniques and movement-based care.',
   },
   {
     number: '04',
-    name: 'Restore',
-    title: 'Hands-on care begins.',
-    photo: {
-      src: '/images/muscle-scraping.webp',
-      alt: "Instrument-assisted muscle scraping on a patient's lower back",
-    },
-    text: "When appropriate, we'll begin individualized hands-on care, which may include adjustments, soft tissue work or other techniques based on your assessment and comfort.",
+    name: 'Empower',
+    title: 'Tools for life beyond the visit.',
+    text: 'We share practical strategies and education to help you better understand and care for your body beyond your appointment.',
+  },
+]
+
+// "A whole-body approach to chiropractic care." Parts of one plan, not separate appointments.
+export const modalities: Pillar[] = [
+  {
+    name: 'Chiropractic adjustments',
+    text: 'Hands-on techniques tailored to your individual needs to support joint mobility, movement and musculoskeletal function.',
+    photo: { src: '/images/neck-adjustment.webp', alt: "Dr. Tiffany adjusting a patient's neck" },
   },
   {
-    number: '05',
-    name: 'Transform',
-    title: 'We build from there.',
-    text: "We'll build from there with relevant movement and strengthening strategies, check your progress and adapt your plan along the way.",
+    name: 'Soft tissue therapy',
+    text: 'Targeted hands-on techniques to address muscular tension, discomfort and movement restrictions.',
+    photo: {
+      src: '/images/low-back-adjustment.webp',
+      alt: 'Hands-on soft tissue work on the lower back',
+    },
+  },
+  {
+    name: 'Cupping therapy',
+    text: 'A complementary hands-on therapy that may help address muscular discomfort and support movement.',
+    photo: { src: '/images/cupping.webp', alt: "Cupping therapy on a patient's lower back" },
+  },
+  {
+    name: 'Instrument-assisted soft tissue mobilization',
+    text: 'Specialized tools used as part of an individualized approach to soft tissue care and mobility.',
+    photo: {
+      src: '/images/muscle-scraping.webp',
+      alt: 'Instrument-assisted soft tissue mobilization on the lower back',
+    },
+  },
+  {
+    name: 'Mobility and rehabilitation',
+    text: 'Personalized exercises and movement strategies designed to help develop mobility, strength, stability and confidence in your body’s capabilities.',
+    photo: {
+      src: '/images/dr-tiffany-cupping-stretch.webp',
+      alt: 'Dr. Tiffany guiding a patient through a stretch',
+    },
+  },
+  {
+    name: 'Kinesiology taping',
+    text: 'A supportive technique that may be incorporated into your care based on your individual needs and activities.',
+  },
+  {
+    name: 'Prenatal chiropractic care',
+    text: 'Individualized care that considers the physical changes, comfort and movement needs of the body throughout pregnancy.',
+  },
+]
+
+// "Care for every chapter of life."
+export const audiences: string[] = [
+  'Desk workers navigating the physical demands of prolonged sitting.',
+  'Beauty professionals who spend hours in repetitive or sustained positions.',
+  'Active individuals looking to support their movement and physical well-being.',
+  'Expecting mothers navigating the physical changes of pregnancy.',
+  'Parents balancing the demands of caring for themselves and their families.',
+  'Anyone experiencing everyday stiffness, discomfort or movement limitations.',
+]
+
+// "The meaning behind Kör Body."
+export const meaning: Pillar[] = [
+  {
+    name: 'Wholeness',
+    text: 'Inspired by the symbolism of a circle, Kör represents wholeness, interconnectedness and the importance of seeing the body beyond its individual parts.',
+  },
+  {
+    name: 'Strength',
+    text: 'The connection between Kör and “core” reflects our appreciation for movement, stability, strength and rehabilitation. We encourage you to take an active role in your physical well-being.',
+  },
+  {
+    name: 'Connection',
+    text: 'At the core of our practice is you. Your experiences, goals, concerns and individual needs guide the care we provide.',
+  },
+  {
+    name: 'Body',
+    text: 'Body represents our passion for hands-on care, movement and developing a deeper understanding of the body that carries us through life.',
+  },
+]
+
+// "The values at our core."
+export const values: Pillar[] = [
+  {
+    name: 'Compassion',
+    text: 'We see the person beyond their symptoms and honor the individuality of every patient’s experience.',
+  },
+  {
+    name: 'Intention',
+    text: 'From the way we listen to the way we provide care, every part of your experience has a purpose.',
+  },
+  {
+    name: 'Education',
+    text: 'Understanding your body is an important step toward developing confidence in it.',
+  },
+  {
+    name: 'Movement',
+    text: 'We support physical capabilities and encourage an active role in your own well-being.',
+  },
+  {
+    name: 'Connection',
+    text: 'We strive to create a welcoming environment built on trust, respect, communication and collaboration.',
+  },
+  {
+    name: 'Growth',
+    text: 'Every journey is different. We celebrate progress, encourage curiosity and embrace the process of becoming more capable.',
   },
 ]
 
 // Only verified credentials belong here.
 export const credentials: Credential[] = [
   { title: 'Doctor of Chiropractic', detail: 'Dr. Tiffany Nguyen, DC' },
+  { title: 'California Licensed Chiropractor' },
   { title: 'Webster Technique' },
   { title: 'Functional Range Conditioning' },
-  // TODO: add current CA license and other verified credentials.
 ]
 
 // Approved patient testimonials only, with permission. The section stays hidden while this is empty.
 export const testimonials: Testimonial[] = []
 
+// Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
 export const faqs: Faq[] = [
   {
     question: 'Do I need to be an athlete?',
@@ -187,7 +255,7 @@ export const faqs: Faq[] = [
   },
   {
     question: 'Do you accept insurance?',
-    answer: 'Kör Body is private-pay. [Confirm receipt/superbill process before adding specifics.]',
+    answer: 'Kör Body is a private-pay practice.',
   },
   {
     question: 'How do I schedule?',

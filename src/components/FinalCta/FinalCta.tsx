@@ -4,26 +4,31 @@ import { BOOKING_URL } from '../../content/site'
 import Button from '../Button/Button'
 import './FinalCta.css'
 
-// "Shall we begin?" style closing section: frosted card over a photo.
+// Closing booking section: frosted card over a photo.
 interface FinalCtaProps {
+  title?: string
+  buttonLabel?: string
   children: ReactNode
 }
 
-function FinalCta({ children }: FinalCtaProps) {
+function FinalCta({
+  title = 'Your next chapter starts with you',
+  buttonLabel = 'Book Your Kör Body Experience',
+  children,
+}: FinalCtaProps) {
   return (
     <section id="book" className="final-cta">
       <div className="final-cta__frame">
         <div className="final-cta__card">
-          <p className="final-cta__eyebrow">Ready when you are</p>
-          <h2 className="final-cta__title">Let&rsquo;s figure out what your body needs.</h2>
+          <h2 className="final-cta__title">{title}</h2>
           <div className="final-cta__body">{children}</div>
           <Button to={BOOKING_URL} variant="ghost">
-            Book your first visit
+            {buttonLabel}
           </Button>
           <p className="final-cta__alt">
-            Not ready to book?{' '}
+            Have a question first?{' '}
             <Link to="/contact#question" className="text-link">
-              Ask a question
+              Contact us
             </Link>
           </p>
         </div>

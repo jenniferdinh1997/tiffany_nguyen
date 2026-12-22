@@ -12,21 +12,20 @@ function MeetDoctor() {
         position="center 30%"
         className="meet__photo"
       />
-      <p className="meet__eyebrow">Meet the founder</p>
-      <h2 className="meet__title">Hey, I&rsquo;m Dr. Tiffany!</h2>
+      <p className="meet__eyebrow">Meet your chiropractor</p>
+      <h2 className="meet__title">Meet Dr. Tiffany</h2>
       <div className="meet__body">
         <p className="meet__lead">
-          I&rsquo;m a movement-based chiropractor who believes good care starts with actually
-          listening.
+          Hi, I&rsquo;m Dr. Tiffany! I&rsquo;m your chiropractor, movement enthusiast, wellness
+          lover and the founder of Kör Body Chiropractic &amp; Wellness.
         </p>
         <p>
-          I wasn&rsquo;t the athlete in the room growing up. I know what it feels like to be a
-          beginner. That&rsquo;s why I&rsquo;ve created a space where you can feel comfortable
-          asking questions and learning about your body, no matter where you&rsquo;re starting.
+          I believe healthcare should feel human. It should be a space where you can ask questions,
+          express your concerns and learn about your body without feeling intimidated or judged.
         </p>
       </div>
       <Button to="/about" variant="outline">
-        Meet your chiropractor
+        More About Dr. Tiffany
       </Button>
       <PressFeature />
     </section>

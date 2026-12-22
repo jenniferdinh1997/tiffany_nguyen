@@ -133,3 +133,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+.contact__social {
+  display: inline-block;
+  margin-top: 24px;
+  border-bottom: 1px solid currentColor;
+  color: rgb(var(--cream-rgb) / 0.85);
+}

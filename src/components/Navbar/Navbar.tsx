@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { BOOKING_URL, navLinks } from '../../content/site'
+import { BOOKING_URL, BOOK_LABEL, navLinks } from '../../content/site'
 import './Navbar.css'
 
 // overlay: white text floating over the home hero photo. Otherwise a solid cream bar.
@@ -31,7 +31,7 @@ function Navbar({ overlay = false }) {
           </NavLink>
         ))}
         <Link to={BOOKING_URL} className="navbar__cta" onClick={close}>
-          Book your first visit
+          {BOOK_LABEL}
         </Link>
       </nav>
     </header>

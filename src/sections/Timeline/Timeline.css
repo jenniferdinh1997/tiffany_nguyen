@@ -18,6 +18,8 @@
 }
 
 .timeline__title {
+  max-width: 20ch;
+  margin: 0 auto;
   font-family: var(--font-serif);
   font-size: var(--text-h2);
   color: var(--emerald-deep);

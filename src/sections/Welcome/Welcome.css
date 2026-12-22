@@ -1,11 +1,11 @@
-.identification {
+.welcome {
   padding: clamp(64px, 8vw, 112px) var(--page-gutter);
-  background: var(--color-blush);
+  background: var(--color-cream);
   color: var(--color-rose);
   text-align: center;
 }
 
-.identification__eyebrow {
+.welcome__eyebrow {
   margin-bottom: 12px;
   font-size: var(--text-label);
   font-weight: var(--weight-semibold);
@@ -13,17 +13,25 @@
   text-transform: uppercase;
 }
 
-.identification__title {
+.welcome__title {
   max-width: 18ch;
   margin: 0 auto clamp(28px, 4vw, 48px);
   font-family: var(--font-serif);
   font-size: var(--text-h2);
 }
 
-.identification__body {
+.welcome__body {
   display: grid;
   gap: 1.2em;
   max-width: 44rem;
   margin: 0 auto;
   font-size: var(--text-lead);
+}
+
+.welcome__statement {
+  margin-top: 0.4em;
+  font-family: var(--font-serif);
+  font-size: var(--text-statement);
+  font-style: italic;
+  line-height: var(--leading-snug);
 }

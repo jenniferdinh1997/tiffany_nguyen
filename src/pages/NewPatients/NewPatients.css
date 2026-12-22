@@ -1,0 +1,18 @@
+/* New Patients page. */
+
+.new-patients__info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(32px, 5vw, 80px);
+}
+
+.new-patients__block {
+  padding-top: 24px;
+  border-top: 1px solid var(--color-line);
+}
+
+@media (max-width: 760px) {
+  .new-patients__info {
+    grid-template-columns: 1fr;
+  }
+}

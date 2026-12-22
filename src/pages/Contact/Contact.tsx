@@ -4,6 +4,9 @@ import FinalCta from '../../components/FinalCta/FinalCta'
 import PageMeta from '../../components/PageMeta/PageMeta'
 import {
   BOOKING_URL,
+  BOOK_LABEL,
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
   MAPS_URL,
   OFFICE_ADDRESS,
   OFFICE_EMAIL,
@@ -23,12 +26,36 @@ function Contact() {
     <>
       <PageMeta
         title="Contact | Kör Body"
-        description="Contact Kör Body Chiropractic & Wellness, inside Skin & Soul in Fountain Valley, CA. Book online or ask a question."
+        description="Visit Kör Body Chiropractic & Wellness inside Skin & Soul in Fountain Valley, California. Book your experience or ask a question."
       />
       <section className="inquire">
         <p className="inquire__eyebrow">Contact</p>
         <h1 className="inquire__title">Inquire</h1>
         <p className="inquire__text">Have a question? I&rsquo;d love to hear from you.</p>
+      </section>
+
+      <section className="section section--sand">
+        <div className="split split--top">
+          <div>
+            <p className="eyebrow">Our space</p>
+            <h2 className="heading">A space for intentional care</h2>
+          </div>
+          <div className="prose prose--lead">
+            <p>
+              Located within Skin &amp; Soul in Fountain Valley, California, Kör Body offers a
+              private, welcoming environment designed for intentional, one-on-one care.
+            </p>
+            <p>
+              Our space brings together the warmth of a wellness studio and the professionalism of a
+              chiropractic practice, creating an environment where you can feel comfortable, ask
+              questions and focus on yourself.
+            </p>
+            <p>
+              We&rsquo;ve created a space for you to step away from the demands of everyday life and
+              reconnect with your body.
+            </p>
+          </div>
+        </div>
       </section>
 
       <section id="question" className="contact">
@@ -48,12 +75,15 @@ function Contact() {
           </address>
           <div className="contact__actions">
             <Button to={BOOKING_URL} variant="light">
-              Book online
+              {BOOK_LABEL}
             </Button>
             <Button to={MAPS_URL ?? '/contact'} variant="ghost">
               Get directions
             </Button>
           </div>
+          <a href={INSTAGRAM_URL} className="contact__social" target="_blank" rel="noreferrer">
+            @{INSTAGRAM_HANDLE} on Instagram
+          </a>
         </div>
 
         <form

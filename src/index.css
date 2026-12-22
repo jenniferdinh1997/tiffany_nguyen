@@ -76,15 +76,13 @@ h2 em {
 .faq__question,
 .inquire__eyebrow,
 .meet__eyebrow,
-.approach__eyebrow,
+.self-care__eyebrow,
 .services-dark__eyebrow,
 .credentials__eyebrow,
 .credentials__detail,
 .testimonials__eyebrow,
-.newsletter__eyebrow,
-.final-cta__eyebrow,
 .timeline__eyebrow,
-.identification__eyebrow,
+.welcome__eyebrow,
 .stamp__author {
   font-family: var(--font-label);
 }
@@ -121,6 +119,16 @@ h2 em {
   color: var(--color-cream);
 }
 
+.section--blush {
+  background: var(--color-blush);
+}
+
+/* Deep green band with light text; uses the same rules as dark sections. */
+.section--emerald {
+  background: var(--color-sky);
+  color: var(--color-cream);
+}
+
 .section--tight {
   padding-top: clamp(48px, 6vw, 80px);
   padding-bottom: clamp(48px, 6vw, 80px);
@@ -154,7 +162,8 @@ h2 em {
   color: var(--color-clay);
 }
 
-.section--ink .eyebrow {
+.section--ink .eyebrow,
+.section--emerald .eyebrow {
   color: var(--emerald-light);
 }
 
@@ -174,7 +183,8 @@ h2 em {
   color: var(--color-muted);
 }
 
-.section--ink .prose {
+.section--ink .prose,
+.section--emerald .prose {
   color: rgb(var(--cream-rgb) / 0.78);
 }
 
@@ -189,7 +199,8 @@ h2 em {
   color: var(--color-ink);
 }
 
-.section--ink .pull-quote {
+.section--ink .pull-quote,
+.section--emerald .pull-quote {
   color: var(--color-cream);
 }
 

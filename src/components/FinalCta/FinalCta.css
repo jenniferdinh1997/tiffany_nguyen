@@ -27,13 +27,6 @@
   text-align: center;
 }
 
-.final-cta__eyebrow {
-  font-size: var(--text-label);
-  font-weight: var(--weight-semibold);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: rgb(var(--cream-rgb) / 0.7);
-}
 
 .final-cta__title {
   font-family: var(--font-serif);

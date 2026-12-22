@@ -1,38 +1,41 @@
 import FinalCta from '../../components/FinalCta/FinalCta'
-import NewsletterSignup from '../../components/NewsletterSignup/NewsletterSignup'
 import PageMeta from '../../components/PageMeta/PageMeta'
-import Approach from '../../sections/Approach/Approach'
-import FaqSection from '../../sections/FaqSection/FaqSection'
 import Hero from '../../sections/Hero/Hero'
-import Identification from '../../sections/Identification/Identification'
 import MeetDoctor from '../../sections/MeetDoctor/MeetDoctor'
+import SelfCare from '../../sections/SelfCare/SelfCare'
 import ServicesDark from '../../sections/ServicesDark/ServicesDark'
 import Testimonials from '../../sections/Testimonials/Testimonials'
 import Timeline from '../../sections/Timeline/Timeline'
+import Welcome from '../../sections/Welcome/Welcome'
 import './Home.css'
 
-// Sections follow the Kör Body Website Copy Guide: first impression, then trust, then booking.
+// Order follows the revised Website Copy Guide: hero and welcome, the care experience and
+// services, self-care philosophy, founder introduction and a booking invitation.
 function Home() {
   return (
     <>
       <PageMeta
         title="Kör Body Chiropractic & Wellness | Fountain Valley, CA"
-        description="Personalized, one-on-one movement-based chiropractic care with Dr. Tiffany Nguyen in Fountain Valley, CA. Learn about services and what to expect."
+        description="Personalized, whole-person chiropractic care with Dr. Tiffany Nguyen, DC, inside Skin & Soul in Fountain Valley, California."
       />
       <Hero />
-      <Identification />
-      <Approach />
-      <MeetDoctor />
-      <ServicesDark />
-      <Testimonials />
+      <Welcome />
       <Timeline />
-      <FaqSection />
-      <NewsletterSignup />
+      <ServicesDark />
+      <SelfCare />
+      <MeetDoctor />
+      <Testimonials />
       <FinalCta>
         <p>
-          Find Kör Body inside Skin &amp; Soul in Fountain Valley, California. You don&rsquo;t need
-          to know exactly what&rsquo;s wrong before reaching out. We&rsquo;ll start together.
+          You don&rsquo;t need to have everything figured out to begin prioritizing your physical
+          well-being.
         </p>
+        <p>
+          Whether you&rsquo;re experiencing discomfort, navigating changes in your body or looking
+          for a more intentional approach to care, we&rsquo;re here to support you.
+        </p>
+        <p>Let&rsquo;s discover what your body needs, together.</p>
+        <p className="pull-quote">Confidence in your body begins at the core.</p>
       </FinalCta>
     </>
   )

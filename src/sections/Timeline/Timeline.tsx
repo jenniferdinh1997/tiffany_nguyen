@@ -1,21 +1,21 @@
 import Button from '../../components/Button/Button'
-import { firstVisitSteps } from '../../content/site'
+import { careSteps } from '../../content/site'
 import './Timeline.css'
 
 function Timeline() {
   return (
     <section className="timeline">
       <header className="timeline__header">
-        <p className="timeline__eyebrow">What to expect</p>
-        <h2 className="timeline__title">Let&rsquo;s figure it out together.</h2>
+        <p className="timeline__eyebrow">Your experience</p>
+        <h2 className="timeline__title">Care that takes the time to understand you</h2>
         <p className="timeline__intro">
-          You don&rsquo;t need to know what&rsquo;s wrong before your first visit. Here&rsquo;s how
-          we&rsquo;ll get started.
+          No two bodies are the same. Our one-on-one appointments are designed to give you time,
+          attention and individualized care.
         </p>
       </header>
 
       <ol className="timeline__list">
-        {firstVisitSteps.map((step, i) => (
+        {careSteps.map((step, i) => (
           <li key={step.number} className={`timeline__step${i % 2 ? ' is-flipped' : ''}`}>
             <div className="timeline__polaroid">
               {step.photo ? (
@@ -40,9 +40,8 @@ function Timeline() {
       </ol>
 
       <footer className="timeline__footer">
-        <p>You deserve care that meets you where you are.</p>
-        <Button to="/what-to-expect" variant="outline">
-          See what to expect
+        <Button to="/new-patients" variant="outline">
+          What to Expect as a New Patient
         </Button>
       </footer>
     </section>
