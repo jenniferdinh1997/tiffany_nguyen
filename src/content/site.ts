@@ -173,18 +173,25 @@ export const audiences: string[] = [
   'Anyone experiencing everyday stiffness, discomfort or movement limitations.',
 ]
 
-// "What we treat": common concerns, from the copy guide. Add only conditions Dr. Tiffany confirms.
+// "What we treat": Dr. Tiffany's conditions list from the original site.
 export const conditions: string[] = [
-  'Back discomfort',
-  'Neck discomfort',
-  'Shoulder concerns',
-  'Hip concerns',
+  'Back pain',
+  'Neck pain',
+  'Shoulder pain',
+  'Hip pain',
+  'Knee pain',
+  'Sciatica',
+  'Disc-related conditions',
+  'Headaches & migraines',
   'Muscle tension',
-  'Stiffness',
-  'Limited movement',
-  'Returning to activity',
-  'Prenatal care',
-  'Postpartum care',
+  'Mobility restrictions',
+  'Sports injuries',
+  'Ankle sprains & strains',
+  "Tennis & golfer's elbow",
+  'Carpal tunnel',
+  'Osteoarthritis',
+  'Prenatal & postpartum care',
+  'Recovery & rehabilitation',
 ]
 
 // "The meaning behind Kör Body."
