@@ -8,7 +8,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer__brand">
         <Logo variant="lockup" tone="light" className="footer__logo" title="Kör Body Chiropractic & Wellness" />
-        <p className="footer__signoff">Making chiropractic care feel human.</p>
+        <p className="footer__signoff">Kör begins with you.</p>
       </div>
 
       <nav className="footer__nav" aria-label="Footer">
