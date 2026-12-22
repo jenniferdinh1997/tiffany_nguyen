@@ -49,8 +49,8 @@ export interface Pillar {
 // The main call to action, used on every booking button.
 export const BOOK_LABEL = 'Book Your Experience'
 
-// Where every booking button goes. Swap for the confirmed JaneApp booking link.
-export const BOOKING_URL = '/contact#book'
+// Where every booking button goes: Dr. Tiffany's JaneApp booking page (opens in a new tab).
+export const BOOKING_URL = 'https://thechiropractiff.janeapp.com/#staff_member/1'
 
 // Link to the VoyageLA article.
 export const FEATURE_URL: string | null =

@@ -32,9 +32,15 @@ function Navbar({ overlay = false }) {
             {link.label}
           </NavLink>
         ))}
-        <Link to={BOOKING_URL} className="navbar__cta" onClick={close}>
+        <a
+          href={BOOKING_URL}
+          className="navbar__cta"
+          target="_blank"
+          rel="noreferrer"
+          onClick={close}
+        >
           {BOOK_LABEL}
-        </Link>
+        </a>
       </nav>
     </header>
   )
