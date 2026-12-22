@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 // Brand fonts, bundled with the site. DM Sans stands in for Absans until its web font files are added.
-import '@fontsource/cormorant-garamond/500-italic.css'
+import '@fontsource/libre-bodoni/400-italic.css'
 import '@fontsource/gilda-display/400.css'
 import '@fontsource/montserrat/500.css'
 import '@fontsource/montserrat/600.css'

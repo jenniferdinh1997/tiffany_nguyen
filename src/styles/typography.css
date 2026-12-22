@@ -7,7 +7,7 @@
 
   Fonts
     Gilda Display     headlines (display, H1, H2)
-    Cormorant Garamond  accent lines: taglines, closing quotes, highlighted words (medium italic)
+    Libre Bodoni      accent lines: taglines, closing quotes, highlighted words (italic)
     Absans            body text and paragraphs, regular only (DM Sans stands in for now)
     Montserrat        buttons, labels, H3 and H4, semibold
 */
@@ -15,9 +15,9 @@
 :root {
   /* Font families */
   --font-serif: 'Gilda Display', Georgia, serif;
-  /* Accent lines (taglines, statements, highlighted words): Cormorant Garamond medium italic. */
-  --font-accent: 'Cormorant Garamond', Georgia, serif;
-  --weight-accent: 500;
+  /* Accent lines (taglines, statements, highlighted words): Libre Bodoni italic. */
+  --font-accent: 'Libre Bodoni', Georgia, serif;
+  --weight-accent: 400;
   --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
   --font-label: 'Montserrat', system-ui, sans-serif;
   --font-backup: 'Playfair Display', Georgia, serif;
