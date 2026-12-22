@@ -22,7 +22,10 @@ export interface Step {
 
 export interface Credential {
   title: string
-  detail?: string
+  /** The certifying organization's website, where visitors can learn more. */
+  url: string
+  /** Who runs the certification, shown under the name. */
+  source: string
 }
 
 export interface Testimonial {
@@ -218,10 +221,16 @@ export const values: Pillar[] = [
 
 // Only verified credentials belong here.
 export const credentials: Credential[] = [
-  { title: 'Doctor of Chiropractic', detail: 'Dr. Tiffany Nguyen, DC' },
-  { title: 'California Licensed Chiropractor' },
-  { title: 'Webster Technique' },
-  { title: 'Functional Range Conditioning' },
+  {
+    title: 'Webster Technique',
+    source: 'ICPA',
+    url: 'https://icpa4kids.com/',
+  },
+  {
+    title: 'Functional Range Conditioning',
+    source: 'Functional Anatomy Seminars',
+    url: 'https://functionalanatomyseminars.com/',
+  },
 ]
 
 // Approved patient testimonials only, with permission. The section stays hidden while this is empty.

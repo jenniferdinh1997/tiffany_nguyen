@@ -1,19 +1,27 @@
 import { credentials } from '../../content/site'
 import './Credentials.css'
 
-// Education and certifications, shown as a row of cards.
+// Certifications, each linking to the certifying organization's website.
 function Credentials() {
   return (
     <section className="credentials">
-      <p className="credentials__eyebrow">Education + certifications</p>
-      <h2 className="credentials__title">
-        Always learning. <em>Always evolving.</em>
-      </h2>
+      <h2 className="credentials__title">Certifications</h2>
       <ul className="credentials__grid">
         {credentials.map((item) => (
-          <li key={item.title} className="credentials__card">
-            <h3 className="credentials__name">{item.title}</h3>
-            {item.detail && <p className="credentials__detail">{item.detail}</p>}
+          <li key={item.title}>
+            <a
+              className="credentials__card"
+              href={item.url}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <h3 className="credentials__name">{item.title}</h3>
+              <span className="credentials__link">
+                Learn more at {item.source}
+                <span aria-hidden="true"> &#8599;</span>
+                <span className="visually-hidden"> (opens in a new tab)</span>
+              </span>
+            </a>
           </li>
         ))}
       </ul>
