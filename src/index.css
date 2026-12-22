@@ -62,7 +62,7 @@ h4 {
 /* Italic accent words inside headlines, e.g. <em>Always evolving.</em> */
 h1 em,
 h2 em {
-  font-family: var(--font-accent); /* Gilda Display accent */
+  font-family: var(--font-accent); /* accent font */
   font-style: normal;
 }
 

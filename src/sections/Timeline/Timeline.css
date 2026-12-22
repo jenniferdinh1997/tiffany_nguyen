@@ -100,7 +100,7 @@
   color: var(--color-ink);
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-family: var(--font-accent); /* Gilda Display accent */
+  font-family: var(--font-accent); /* accent font */
   font-style: normal;
 }
 
@@ -131,7 +131,7 @@
   margin-top: clamp(40px, 6vw, 72px);
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-family: var(--font-accent); /* Gilda Display accent */
+  font-family: var(--font-accent); /* accent font */
   font-style: normal;
   line-height: var(--leading-snug);
   text-align: center;
