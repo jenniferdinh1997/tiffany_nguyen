@@ -35,7 +35,6 @@ function Home() {
           for a more intentional approach to care, we&rsquo;re here to support you.
         </p>
         <p>Let&rsquo;s discover what your body needs, together.</p>
-        <p className="pull-quote">Confidence in your body begins at the core.</p>
       </FinalCta>
     </>
   )
