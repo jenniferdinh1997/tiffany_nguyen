@@ -16,7 +16,7 @@ function Home() {
     <>
       <PageMeta
         title="Kör Body Chiropractic & Wellness | Fountain Valley, CA"
-        description="Personalized chiropractic care in Fountain Valley, CA that brings together hands-on bodywork, core rehabilitation, movement and education to help you feel more confident in your body."
+        description="A refined approach to chiropractic care in Fountain Valley, CA, combining hands-on bodywork, adjustments, intentional movement, and education."
       />
       <Hero />
       <Welcome />
