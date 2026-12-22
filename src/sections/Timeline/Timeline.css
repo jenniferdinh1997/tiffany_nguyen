@@ -113,16 +113,21 @@
 }
 
 .timeline__name {
-  font-size: var(--text-h3);
-  font-weight: var(--weight-bold);
+  font-family: var(--font-serif);
+  font-size: var(--text-step-name);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0;
+  text-transform: none;
+  line-height: var(--leading-heading);
   color: var(--emerald-deep);
 }
 
 .timeline__step-title {
-  margin: 6px 0;
-  font-family: var(--font-label);
-  font-size: var(--text-small);
-  font-weight: var(--weight-semibold);
+  margin: 8px 0 10px;
+  font-size: var(--text-step-title);
+  font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
+  font-style: italic;
 }
 
 .timeline__footer {

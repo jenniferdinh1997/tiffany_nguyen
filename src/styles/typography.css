@@ -29,6 +29,8 @@
   --text-h2-sm: clamp(1.75rem, 3vw, 2.5rem); /* smaller section headlines */
   --text-statement: clamp(1.4rem, 2.2vw, 1.9rem); /* serif statements, quotes, accent lines */
   --text-h3: clamp(1.25rem, 1.8vw, 1.5rem); /* Montserrat subheads: step and service names */
+  --text-step-name: clamp(1.9rem, 3vw, 2.5rem); /* Gilda step names: Listen, Understand, Care, Empower */
+  --text-step-title: clamp(1.15rem, 1.6vw, 1.35rem); /* italic line under each step name */
   --text-h4: 1.05rem; /* Montserrat card titles, FAQ questions, footer menu */
   --text-lead: 1.125rem; /* intro paragraphs */
   --text-body: 1rem; /* paragraphs */
