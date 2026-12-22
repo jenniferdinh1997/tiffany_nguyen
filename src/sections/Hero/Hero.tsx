@@ -12,12 +12,12 @@ function Hero() {
       <Navbar overlay />
 
       <div className="hero__content">
-        <p className="hero__tagline">Movement-based chiropractic care in Fountain Valley, CA</p>
         <h1 className="hero__title">
-          Confidence begins
-          <br />
-          at the core.
+          <span className="hero__brand">Kör Body</span>
+          <span className="hero__brand-sub">Chiropractic &amp; Wellness</span>
         </h1>
+        <p className="hero__location">Fountain Valley, CA</p>
+        <p className="hero__tagline">Confidence begins at the core.</p>
         <div className="hero__footer">
           <p className="hero__intro">
             Personalized, one-on-one chiropractic care that goes beyond the adjustment. Hands-on
