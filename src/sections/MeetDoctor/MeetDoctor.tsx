@@ -16,14 +16,17 @@ function MeetDoctor() {
       <h2 className="meet__title">Meet Dr. Tiffany</h2>
       <div className="meet__body">
         <p className="meet__lead">
-          Hi, I&rsquo;m Dr. Tiffany! I&rsquo;m your chiropractor, movement enthusiast, wellness
-          lover and the founder of Kör Body Chiropractic &amp; Wellness.
+          Hi, I&rsquo;m your chiropractor, movement enthusiast, wellness lover, and the founder of
+          Kör Body Chiropractic &amp; Wellness.
         </p>
         <p>
-          I believe every body has a story worth understanding. Every individual
-          deserves care that is intentional, personal, and unrushed. It should be a space where you
-          can ask questions, express your concerns and learn about your body without feeling
-          intimidated or judged.
+          I believe every body has a story worth understanding. Our experiences shape the way we
+          move, feel, and function. Every individual deserves care that is intentional, personal,
+          and unrushed.
+        </p>
+        <p>
+          My goal is to create a space where you feel comfortable asking questions, expressing your
+          concerns, and learning about your body without feeling intimidated or judged.
         </p>
       </div>
       <Button to="/about" variant="outline">
