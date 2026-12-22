@@ -20,9 +20,9 @@ function Hero() {
         <p className="hero__tagline">Confidence in your body begins at the core.</p>
         <div className="hero__footer">
           <p className="hero__intro">
-            Personalized chiropractic care for the way you move, feel and experience life. Through
-            hands-on care, movement, rehabilitation and education, we&rsquo;re here to support you
-            through every chapter of your body&rsquo;s journey.
+            Personalized chiropractic care that brings together hands-on bodywork, core
+            rehabilitation, movement and education. By caring for the body as a whole, we help you
+            build strength, restore movement and feel more confident in your body.
           </p>
           <div className="hero__actions">
             <Button to={BOOKING_URL} variant="light">

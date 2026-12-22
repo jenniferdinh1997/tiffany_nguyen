@@ -16,7 +16,7 @@ function Home() {
     <>
       <PageMeta
         title="Kör Body Chiropractic & Wellness | Fountain Valley, CA"
-        description="Personalized, whole-person chiropractic care with Dr. Tiffany Nguyen, DC, inside Skin & Soul in Fountain Valley, California."
+        description="Personalized chiropractic care in Fountain Valley, CA that brings together hands-on bodywork, core rehabilitation, movement and education to help you feel more confident in your body."
       />
       <Hero />
       <Welcome />
