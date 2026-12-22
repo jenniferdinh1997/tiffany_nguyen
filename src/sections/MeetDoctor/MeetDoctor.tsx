@@ -20,7 +20,7 @@ function MeetDoctor() {
           lover and the founder of Kör Body Chiropractic &amp; Wellness.
         </p>
         <p>
-          I believe healthcare should feel human. It should be a space where you can ask questions,
+          I believe chiropractic care should feel human. It should be a space where you can ask questions,
           express your concerns and learn about your body without feeling intimidated or judged.
         </p>
       </div>
