@@ -87,10 +87,6 @@ function OurCare() {
               </ul>
             </div>
           </div>
-          <p className="treat__note">
-            Not every concern is appropriate for chiropractic care. Your assessment helps guide our
-            next steps.
-          </p>
         </div>
       </section>
 

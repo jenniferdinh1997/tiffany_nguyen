@@ -172,10 +172,3 @@
   font-size: var(--text-body);
   color: var(--color-ink);
 }
-
-.treat__note {
-  max-width: 36rem;
-  margin: 24px auto 0;
-  font-size: var(--text-small);
-  color: var(--color-muted);
-}
