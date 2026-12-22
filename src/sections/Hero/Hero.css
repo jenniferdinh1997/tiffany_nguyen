@@ -34,7 +34,7 @@
 }
 
 .hero__brand-sub {
-  font-size: calc(var(--text-display) * 0.36); /* about a third of "Kör Body", so the line sits just narrower than it */
+  font-size: calc(var(--text-display) * 0.42); /* a bit under half of "Kör Body" */
   line-height: var(--leading-heading);
 }
 
