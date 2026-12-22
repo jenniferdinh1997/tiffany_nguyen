@@ -100,7 +100,8 @@
   color: var(--color-ink);
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
 }
 
 .timeline__text {
@@ -130,7 +131,8 @@
   margin-top: clamp(40px, 6vw, 72px);
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
   line-height: var(--leading-snug);
   text-align: center;
 }

@@ -21,7 +21,8 @@
   margin-top: 32px;
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
   line-height: var(--leading-snug);
   color: var(--color-ink);
 }
@@ -103,7 +104,8 @@
 .chiropractiff__handle {
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
   color: var(--color-cream);
 }
 

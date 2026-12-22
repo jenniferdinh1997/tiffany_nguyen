@@ -44,7 +44,8 @@
   margin-top: clamp(16px, 3vh, 32px);
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
 }
 
 .hero__footer {

@@ -62,7 +62,8 @@ h4 {
 /* Italic accent words inside headlines, e.g. <em>Always evolving.</em> */
 h1 em,
 h2 em {
-  font-style: italic;
+  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-style: normal;
 }
 
 /* Labels: eyebrows, buttons, small caps text */
