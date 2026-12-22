@@ -12,7 +12,6 @@ function MeetDoctor() {
         position="center 30%"
         className="meet__photo"
       />
-      <p className="meet__eyebrow">Meet your chiropractor</p>
       <h2 className="meet__title">Meet Dr. Tiffany</h2>
       <div className="meet__body">
         <p className="meet__lead">

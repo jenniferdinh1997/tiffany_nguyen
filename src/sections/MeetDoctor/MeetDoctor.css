@@ -13,17 +13,8 @@
   border-radius: 12px;
 }
 
-.meet__eyebrow {
-  margin-top: clamp(40px, 5vw, 64px);
-  font-size: var(--text-label);
-  font-weight: var(--weight-semibold);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-muted);
-}
-
 .meet__title {
-  margin: 12px 0 24px;
+  margin: clamp(40px, 5vw, 64px) 0 24px;
   font-family: var(--font-serif);
   font-size: var(--text-h2);
   letter-spacing: var(--tracking-tight);
