@@ -31,7 +31,7 @@ function Navbar({ overlay = false }) {
           </NavLink>
         ))}
         <Link to={BOOKING_URL} className="navbar__cta" onClick={close}>
-          Book a visit
+          Book your first visit
         </Link>
       </nav>
     </header>

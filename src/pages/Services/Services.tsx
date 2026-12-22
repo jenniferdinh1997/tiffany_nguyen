@@ -1,71 +1,71 @@
+import Button from '../../components/Button/Button'
 import FinalCta from '../../components/FinalCta/FinalCta'
 import PageHeader from '../../components/PageHeader/PageHeader'
-import Investment from '../../sections/Investment/Investment'
+import PageMeta from '../../components/PageMeta/PageMeta'
+import { BOOKING_URL, services } from '../../content/site'
 import './Services.css'
-
-const visitIncludes = [
-  'Comprehensive assessment',
-  'Chiropractic adjustments',
-  'Extensive soft tissue work',
-  'Cupping',
-  'Muscle scraping / IASTM',
-  'Manual therapy',
-  'Mobility work',
-  'Corrective exercise',
-  'Personalized recommendations',
-]
 
 function Services() {
   return (
     <>
-      <PageHeader eyebrow="Services" title="Care that’s built around you.">
-        <p>One-on-one chiropractic care, in a private office.</p>
+      <PageMeta
+        title="Chiropractic Services & Pricing | Kör Body"
+        description="Initial, follow-up, and prenatal and postpartum chiropractic visits at Kör Body in Fountain Valley, CA. One-on-one, private-pay care."
+      />
+      <PageHeader
+        eyebrow="Services & pricing"
+        title="Your body isn’t a checklist. Your care shouldn’t be one either."
+      >
+        <p>
+          Each appointment is one-on-one and tailored to your history, goals and assessment.
+          We&rsquo;ll talk through your options together and choose care that makes sense for you.
+        </p>
       </PageHeader>
 
       <section className="section section--sand">
-        <div className="split split--top">
-          <div>
-            <p className="eyebrow">60-minute visit</p>
-            <h2 className="heading">A full one-on-one appointment, built around you.</h2>
-          </div>
-          <div>
-            <p className="prose prose--lead">Your visit may include:</p>
-            <ul className="check-list services__list">
-              {visitIncludes.map((item) => (
-                <li key={item}>{item}</li>
-              ))}
-            </ul>
-          </div>
+        <div className="services-list">
+          {services.map((service) => (
+            <article key={service.name} className="service-card">
+              <h2 className="service-card__name">{service.name}</h2>
+              <p className="service-card__text">{service.description}</p>
+              <dl className="service-card__facts">
+                <div>
+                  <dt>Duration</dt>
+                  <dd>{service.duration}</dd>
+                </div>
+                <div>
+                  <dt>Investment</dt>
+                  <dd>{service.investment}</dd>
+                </div>
+              </dl>
+              <div>
+                <Button to={BOOKING_URL} variant="outline">
+                  {service.cta}
+                </Button>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
       <section className="section">
-        <div className="card-grid section--cream-cards">
-          <article className="card">
-            <p className="card__label">First visit</p>
-            <h3>Getting the full picture.</h3>
+        <div className="split split--top">
+          <div>
+            <p className="eyebrow">Payment</p>
+            <h2 className="heading heading--sm">A private-pay practice.</h2>
+          </div>
+          <div className="prose prose--lead">
             <p>
-              We&rsquo;ll discuss your history, symptoms, lifestyle, movement, and goals, complete
-              an appropriate assessment, and begin treatment when indicated.
+              Kör Body is a private-pay practice. [Confirm accepted payment methods and any
+              receipt/superbill process before publishing.]
             </p>
-            <p>You should leave understanding what we&rsquo;re working on and why.</p>
-          </article>
-          <article className="card">
-            <p className="card__label">Follow-up visit</p>
-            <h3>Your care should evolve as you do.</h3>
-            <p>We&rsquo;ll reassess.</p>
-            <p>We&rsquo;ll talk about what&rsquo;s changed.</p>
-            <p>We&rsquo;ll continue the treatment that makes sense.</p>
-            <p>And when appropriate, we&rsquo;ll progress your movement and strengthening work.</p>
-          </article>
+          </div>
         </div>
       </section>
 
-      <Investment />
-
       <FinalCta>
         <p>You don&rsquo;t need to know exactly what&rsquo;s wrong before reaching out.</p>
-        <p>We&rsquo;ll take it from there.</p>
+        <p>We&rsquo;ll start together.</p>
       </FinalCta>
     </>
   )

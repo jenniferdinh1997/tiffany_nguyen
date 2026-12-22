@@ -2,40 +2,26 @@ import Button from '../../components/Button/Button'
 import Photo from '../../components/Photo/Photo'
 import './Approach.css'
 
-const techniques = [
-  'Chiropractic adjustments',
-  'Extensive soft tissue work',
-  'Cupping',
-  'Muscle scraping',
-  'Manual therapy',
-  'Mobility work',
-  'Corrective exercise',
-]
-
+// "More than just an adjustment." How Dr. Tiffany's care differs.
 function Approach() {
   return (
     <section className="approach">
       <div className="approach__text">
         <p className="approach__eyebrow">My approach</p>
-        <h2 className="approach__title">Nothing I do is random.</h2>
-        <p className="approach__sub">Every technique has a reason.</p>
-        <p className="approach__intro">
-          Your care may include any of these, depending on what your body actually needs:
-        </p>
-        <ul className="approach__list">
-          {techniques.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
+        <h2 className="approach__title">More than just an adjustment.</h2>
         <div className="approach__body">
-          <p>I don&rsquo;t believe in throwing every technique at you just because I can.</p>
           <p>
-            The goal is to understand what&rsquo;s going on, explain it to you, and create a plan
-            that makes sense.
+            Your symptoms are only part of your story. I want to understand your lifestyle, how you
+            move, what matters to you and what you want to get back to doing.
+          </p>
+          <p>
+            Your visit may combine chiropractic adjustments, hands-on soft tissue work, mobility and
+            strengthening strategies when appropriate. Each treatment choice has a reason, and I
+            want you to understand yours.
           </p>
         </div>
         <Button to="/approach" variant="outline">
-          Explore my approach
+          See how I treat
         </Button>
       </div>
       <Photo

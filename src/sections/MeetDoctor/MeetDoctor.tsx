@@ -12,29 +12,21 @@ function MeetDoctor() {
         position="center 30%"
         className="meet__photo"
       />
-      <p className="meet__eyebrow">Meet your chiropractor</p>
-      <h2 className="meet__title">Hey, I&rsquo;m Dr. Tiffany.</h2>
+      <p className="meet__eyebrow">Meet the founder</p>
+      <h2 className="meet__title">Hey, I&rsquo;m Dr. Tiffany!</h2>
       <div className="meet__body">
         <p className="meet__lead">
-          I&rsquo;m a chiropractor who believes good care starts with actually listening.
+          I&rsquo;m a movement-based chiropractor who believes good care starts with actually
+          listening.
         </p>
         <p>
-          I want to know what&rsquo;s hurting, but I also want to know how you move, what
-          you&rsquo;ve been dealing with, what your day-to-day looks like, and what you actually
-          want to get back to doing.
+          I wasn&rsquo;t the athlete in the room growing up. I know what it feels like to be a
+          beginner. That&rsquo;s why I&rsquo;ve created a space where you can feel comfortable
+          asking questions and learning about your body, no matter where you&rsquo;re starting.
         </p>
-        <p>
-          My approach combines chiropractic care with extensive hands-on soft tissue work,
-          mobility, and strengthening strategies when appropriate.
-        </p>
-        <p>
-          Because I don&rsquo;t think you should have to fit into a certain type of person to feel
-          comfortable in a chiropractic office.
-        </p>
-        <p>Everyone starts somewhere.</p>
       </div>
       <Button to="/about" variant="outline">
-        Meet Dr. Tiffany
+        Meet your chiropractor
       </Button>
       <PressFeature />
     </section>

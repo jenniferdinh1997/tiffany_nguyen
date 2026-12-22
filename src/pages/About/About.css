@@ -2,11 +2,6 @@
   aspect-ratio: 16 / 9;
 }
 
-.about__belong {
-  font-family: var(--font-serif);
-  font-size: var(--text-h1);
-}
-
 @media (max-width: 600px) {
   .about__photo {
     aspect-ratio: 4 / 5;

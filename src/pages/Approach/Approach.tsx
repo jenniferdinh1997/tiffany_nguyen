@@ -1,61 +1,84 @@
+import Button from '../../components/Button/Button'
 import FinalCta from '../../components/FinalCta/FinalCta'
 import PageHeader from '../../components/PageHeader/PageHeader'
+import PageMeta from '../../components/PageMeta/PageMeta'
+import Photo from '../../components/Photo/Photo'
 import './Approach.css'
 
+// Techniques are possibilities, not promised parts of every visit.
 const techniques = [
   {
-    title: 'Chiropractic adjustments',
-    text: 'Targeted chiropractic care designed to support joint movement and function.',
+    title: 'Chiropractic adjustments & mobilization',
+    text: 'Hands-on approaches to joints, tailored to your presentation and preferences. Not every appointment requires an adjustment.',
+    photo: { src: '/images/neck-adjustment.webp', alt: 'Dr. Tiffany adjusting a patient’s neck' },
   },
   {
-    title: 'Extensive soft tissue work',
-    text: 'Hands-on work focused on areas of tension, restriction, and discomfort.',
-  },
-  { title: 'Cupping', text: 'Dynamic or static cupping may be incorporated when appropriate.' },
-  {
-    title: 'Muscle scraping / IASTM',
-    text: 'Instrument-assisted soft tissue work used for specific areas of restriction.',
+    title: 'Soft tissue therapy',
+    text: 'Manual therapy and muscle release techniques focused on areas of tension or discomfort as appropriate.',
+    photo: { src: '/images/low-back-adjustment.webp', alt: 'Hands-on soft tissue work on the lower back' },
   },
   {
-    title: 'Manual therapy',
-    text: 'Hands-on techniques selected according to your presentation and goals.',
+    title: 'Cupping & muscle scraping',
+    text: 'Additional hands-on techniques that may be incorporated as part of your individualized care. I’ll explain the approach and discuss your comfort before getting started.',
+    photo: { src: '/images/cupping.webp', alt: 'Cupping therapy on a patient’s lower back' },
   },
   {
-    title: 'Mobility + Functional Range Conditioning',
-    text: 'Movement strategies designed to help you build usable mobility and control.',
+    title: 'Mobility & strengthening',
+    text: 'Movement-based strategies and personalized exercises, when appropriate, to help you work toward your goals inside and outside the treatment room.',
+    photo: {
+      src: '/images/dr-tiffany-cupping-stretch.webp',
+      alt: 'Dr. Tiffany guiding a patient through a stretch',
+    },
   },
   {
-    title: 'Corrective exercise',
-    text: 'Personalized exercises to help you build strength and capacity outside of your appointment.',
-  },
-  {
-    title: 'Webster Technique',
-    text: 'An individualized chiropractic approach used during pregnancy when appropriate.',
+    title: 'KT taping',
+    text: 'May be used when appropriate as part of your care plan; we’ll discuss whether it is relevant for you.',
   },
 ]
 
 function Approach() {
   return (
     <>
-      <PageHeader eyebrow="My approach" title="Your body isn’t a checklist.">
-        <p>There isn&rsquo;t one technique that works for everyone.</p>
-        <p>Your treatment is built from what we find during your assessment.</p>
+      <PageMeta
+        title="My Approach | Kör Body"
+        description="Chiropractic adjustments, soft tissue therapy, cupping, mobility and strengthening, chosen for your body and goals at Kör Body in Fountain Valley, CA."
+      />
+      <PageHeader eyebrow="Approach & techniques" title="Nothing I do is random.">
+        <p>
+          Every treatment choice has a reason. Your assessment, comfort and goals guide which
+          techniques we use, and we&rsquo;ll discuss the plan together.
+        </p>
       </PageHeader>
 
       <section className="section section--sand">
-        <div className="card-grid">
+        <div className="techniques">
           {techniques.map((technique) => (
-            <article key={technique.title} className="card">
-              <h3>{technique.title}</h3>
-              <p>{technique.text}</p>
+            <article key={technique.title} className="technique">
+              <Photo
+                src={technique.photo?.src}
+                alt={technique.photo?.alt}
+                label={`Photo: ${technique.title}`}
+                className="technique__photo"
+              />
+              <h2 className="technique__title">{technique.title}</h2>
+              <p className="technique__text">{technique.text}</p>
             </article>
           ))}
         </div>
       </section>
 
+      <section className="section approach-closing">
+        <h2 className="heading">
+          The point isn&rsquo;t to do everything. <em>It&rsquo;s to do what makes sense for you.</em>
+        </h2>
+        <Button to="/what-to-expect" variant="outline">
+          See what to expect
+        </Button>
+      </section>
+
       <FinalCta>
-        <p className="pull-quote">The point isn&rsquo;t to do everything.</p>
-        <p>The point is to do what you need.</p>
+        <p>You don&rsquo;t need to know exactly what&rsquo;s wrong before reaching out.</p>
+        <p>We&rsquo;ll start together.</p>
       </FinalCta>
     </>
   )

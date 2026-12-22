@@ -114,6 +114,13 @@
   font: inherit;
 }
 
+.newsletter__consent {
+  max-width: 30rem;
+  margin-top: 16px;
+  font-size: var(--text-small);
+  color: var(--color-muted);
+}
+
 .newsletter__status {
   margin-top: 16px;
   color: var(--color-muted);

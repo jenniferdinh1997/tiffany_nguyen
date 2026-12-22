@@ -6,8 +6,12 @@ function Timeline() {
   return (
     <section className="timeline">
       <header className="timeline__header">
-        <p className="timeline__eyebrow">Your first visit</p>
+        <p className="timeline__eyebrow">What to expect</p>
         <h2 className="timeline__title">Let&rsquo;s figure it out together.</h2>
+        <p className="timeline__intro">
+          You don&rsquo;t need to know what&rsquo;s wrong before your first visit. Here&rsquo;s how
+          we&rsquo;ll get started.
+        </p>
       </header>
 
       <ol className="timeline__list">
@@ -36,12 +40,9 @@ function Timeline() {
       </ol>
 
       <footer className="timeline__footer">
-        <p>
-          You don&rsquo;t have to know exactly what&rsquo;s wrong before you come in. That&rsquo;s
-          what I&rsquo;m here for.
-        </p>
-        <Button to="/how-it-works" variant="outline">
-          What to expect
+        <p>You deserve care that meets you where you are.</p>
+        <Button to="/what-to-expect" variant="outline">
+          See what to expect
         </Button>
       </footer>
     </section>

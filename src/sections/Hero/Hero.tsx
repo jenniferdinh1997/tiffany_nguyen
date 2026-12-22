@@ -12,28 +12,27 @@ function Hero() {
       <Navbar overlay />
 
       <div className="hero__content">
-        <p className="hero__tagline">
-          <span>Chiropractic &amp; Wellness</span>
-          <span className="hero__heart" aria-hidden="true">
-            ♥
-          </span>
-          <span>Orange County</span>
-        </p>
+        <p className="hero__tagline">Movement-based chiropractic care in Fountain Valley, CA</p>
         <h1 className="hero__title">
-          Move better.
+          Confidence begins
           <br />
-          Feel stronger.
+          at the core.
         </h1>
         <div className="hero__footer">
           <p className="hero__intro">
-            Personalized, hands-on chiropractic care built around your body, your goals, and the
-            life you want to get back to.
+            Personalized, one-on-one chiropractic care that goes beyond the adjustment. Hands-on
+            treatment, movement and education, built around your body, your goals and your
+            everyday life.
           </p>
-          <Button to={BOOKING_URL} variant="light">
-            Start your journey
-          </Button>
+          <div className="hero__actions">
+            <Button to={BOOKING_URL} variant="light">
+              Book your first visit
+            </Button>
+            <Button to="/approach" variant="ghost">
+              Explore my approach
+            </Button>
+          </div>
         </div>
-        <p className="hero__meta">One-on-one care · 60-minute appointments · Orange County</p>
       </div>
     </section>
   )

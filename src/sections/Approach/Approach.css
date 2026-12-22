@@ -18,46 +18,19 @@
 }
 
 .approach__title {
-  margin: 14px 0 6px;
+  margin: 14px 0 24px;
   font-family: var(--font-serif);
   font-size: var(--text-h2);
 }
 
-.approach__sub {
-  margin-bottom: 28px;
-  font-family: var(--font-serif);
-  font-size: var(--text-statement);
-  font-style: italic;
-  color: var(--emerald-deep);
-}
 
-.approach__intro,
+
+
+
+
 .approach__body {
+  display: grid;
   color: var(--color-muted);
-}
-
-.approach__list {
-  display: grid;
-  gap: 10px;
-  margin: 18px 0 28px;
-  padding: 0;
-  list-style: none;
-}
-
-.approach__list li {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.approach__list li::before {
-  content: '♥';
-  font-size: 0.7rem;
-  color: var(--emerald);
-}
-
-.approach__body {
-  display: grid;
   gap: 0.8em;
   margin-bottom: 32px;
 }

@@ -5,11 +5,9 @@ import Approach from './pages/Approach/Approach'
 import Contact from './pages/Contact/Contact'
 import Faq from './pages/Faq/Faq'
 import Home from './pages/Home/Home'
-import HowItWorks from './pages/HowItWorks/HowItWorks'
-import TheOffice from './pages/TheOffice/TheOffice'
 import NotFound from './pages/NotFound/NotFound'
 import Services from './pages/Services/Services'
-import WhatITreat from './pages/WhatITreat/WhatITreat'
+import WhatToExpect from './pages/WhatToExpect/WhatToExpect'
 
 // Preview builds (VITE_HASH_ROUTER=1) use #/page links so they work on hosts without server rewrites.
 const Router = import.meta.env.VITE_HASH_ROUTER ? HashRouter : BrowserRouter
@@ -21,10 +19,8 @@ function App() {
         <Route element={<Layout />}>
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
-          <Route path="what-i-treat" element={<WhatITreat />} />
           <Route path="services" element={<Services />} />
-          <Route path="how-it-works" element={<HowItWorks />} />
-          <Route path="the-office" element={<TheOffice />} />
+          <Route path="what-to-expect" element={<WhatToExpect />} />
           <Route path="approach" element={<Approach />} />
           <Route path="faq" element={<Faq />} />
           <Route path="contact" element={<Contact />} />
