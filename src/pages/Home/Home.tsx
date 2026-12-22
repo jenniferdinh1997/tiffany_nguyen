@@ -2,7 +2,6 @@ import FinalCta from '../../components/FinalCta/FinalCta'
 import PageMeta from '../../components/PageMeta/PageMeta'
 import Hero from '../../sections/Hero/Hero'
 import MeetDoctor from '../../sections/MeetDoctor/MeetDoctor'
-import SelfCare from '../../sections/SelfCare/SelfCare'
 import ServicesDark from '../../sections/ServicesDark/ServicesDark'
 import Testimonials from '../../sections/Testimonials/Testimonials'
 import Timeline from '../../sections/Timeline/Timeline'
@@ -22,7 +21,6 @@ function Home() {
       <Welcome />
       <Timeline />
       <ServicesDark />
-      <SelfCare />
       <MeetDoctor />
       <Testimonials />
       <FinalCta>
