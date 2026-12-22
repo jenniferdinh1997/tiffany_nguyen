@@ -20,7 +20,7 @@ function MeetDoctor() {
           lover and the founder of Kör Body Chiropractic &amp; Wellness.
         </p>
         <p>
-          I believe caring for the body begins with understanding the person. Every individual
+          I believe every body has a story worth understanding. Every individual
           deserves care that is intentional, personal, and unrushed. It should be a space where you
           can ask questions, express your concerns and learn about your body without feeling
           intimidated or judged.
