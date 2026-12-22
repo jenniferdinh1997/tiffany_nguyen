@@ -32,7 +32,7 @@
   margin-top: 0.4em;
   font-family: var(--font-serif);
   font-size: var(--text-statement);
-  font-family: var(--font-accent); /* matches the Kör Body wordmark */
+  font-family: var(--font-accent); /* Gilda Display accent */
   font-style: normal;
   line-height: var(--leading-snug);
 }

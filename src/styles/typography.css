@@ -6,8 +6,8 @@
   of text always looks the same everywhere on the site.
 
   Fonts
-    Gilda Display     headlines (display, H1, H2)
-    Italiana          accent lines: taglines, statements, highlighted words (matches the wordmark)
+    Instrument Serif  headlines (display, H1, H2)
+    Gilda Display     accent lines: taglines, closing quotes, highlighted words
     Absans            body text and paragraphs, regular only (DM Sans stands in for now)
     Montserrat        buttons, labels, H3 and H4, semibold
     Playfair Display  backup display font, not currently used
@@ -15,9 +15,9 @@
 
 :root {
   /* Font families */
-  --font-serif: 'Gilda Display', Georgia, serif; /* was Instrument Serif */
-  /* Accent lines (taglines, statements, highlighted words): the closest match to the Kör Body wordmark. */
-  --font-accent: 'Italiana', 'Gilda Display', Georgia, serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  /* Accent lines (taglines, statements, highlighted words): Gilda Display. */
+  --font-accent: 'Gilda Display', Georgia, serif;
   --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
   --font-label: 'Montserrat', system-ui, sans-serif;
   --font-backup: 'Playfair Display', Georgia, serif;
