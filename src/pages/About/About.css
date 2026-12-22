@@ -22,7 +22,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-statement);
   font-family: var(--font-accent); /* accent font */
-  font-style: normal;
+  font-style: italic;
   line-height: var(--leading-snug);
   color: var(--color-ink);
 }
@@ -105,7 +105,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-statement);
   font-family: var(--font-accent); /* accent font */
-  font-style: normal;
+  font-style: italic;
   color: var(--color-cream);
 }
 

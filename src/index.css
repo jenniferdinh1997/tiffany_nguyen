@@ -63,7 +63,7 @@ h4 {
 h1 em,
 h2 em {
   font-family: var(--font-accent); /* accent font */
-  font-style: normal;
+  font-style: italic;
 }
 
 /* Labels: eyebrows, buttons, small caps text */
