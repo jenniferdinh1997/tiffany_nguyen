@@ -43,6 +43,7 @@
   font-size: var(--text-h2-sm);
   font-family: var(--font-accent); /* accent font */
   font-weight: var(--weight-accent);
+  letter-spacing: var(--tracking-accent);
   font-style: italic;
   line-height: var(--leading-heading);
 }

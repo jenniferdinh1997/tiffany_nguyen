@@ -18,6 +18,7 @@
   /* Accent lines (taglines, statements, highlighted words): Bodoni Moda italic. */
   --font-accent: 'Bodoni Moda', Georgia, serif;
   --weight-accent: 400;
+  --tracking-accent: -0.01em; /* letter spacing -1, as design apps measure it */
   --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
   --font-label: 'Montserrat', system-ui, sans-serif;
   --font-backup: 'Playfair Display', Georgia, serif;
