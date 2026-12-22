@@ -101,6 +101,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-statement);
   font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
   font-style: italic;
 }
 
@@ -132,6 +133,7 @@
   font-family: var(--font-serif);
   font-size: var(--text-statement);
   font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
   font-style: italic;
   line-height: var(--leading-snug);
   text-align: center;

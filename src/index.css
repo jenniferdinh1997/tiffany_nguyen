@@ -63,6 +63,7 @@ h4 {
 h1 em,
 h2 em {
   font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
   font-style: italic;
 }
 
