@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import Logo from '../Logo/Logo'
 import { INSTAGRAM_HANDLE, INSTAGRAM_URL, OFFICE_ADDRESS, OFFICE_HOST, footerLinks } from '../../content/site'
 import './Footer.css'
 
@@ -6,8 +7,7 @@ function Footer() {
   return (
     <footer className="footer">
       <div className="footer__brand">
-        <p className="footer__name">Kör Body</p>
-        <p className="footer__sub">(Chiropractic &amp; Wellness)</p>
+        <Logo variant="lockup" tone="light" className="footer__logo" title="Kör Body Chiropractic & Wellness" />
         <p className="footer__signoff">Making chiropractic care feel human.</p>
       </div>
 

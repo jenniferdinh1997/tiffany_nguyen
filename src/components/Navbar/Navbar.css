@@ -17,9 +17,17 @@
 }
 
 .navbar__brand {
-  font-family: var(--font-serif);
-  font-size: var(--text-statement);
-  line-height: var(--leading-snug);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navbar__mark {
+  width: 34px;
+}
+
+.navbar__word {
+  width: 112px;
 }
 
 .navbar__menu {

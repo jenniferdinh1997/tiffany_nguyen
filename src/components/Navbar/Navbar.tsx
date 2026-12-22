@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
+import Logo from '../Logo/Logo'
 import { BOOKING_URL, BOOK_LABEL, navLinks } from '../../content/site'
 import './Navbar.css'
 
@@ -10,8 +11,9 @@ function Navbar({ overlay = false }) {
 
   return (
     <header className={`navbar${overlay ? ' navbar--overlay' : ''}`}>
-      <Link to="/" className="navbar__brand" onClick={close}>
-        Kör Body
+      <Link to="/" className="navbar__brand" onClick={close} aria-label="Kör Body home">
+        <Logo variant="mark" tone={overlay ? 'light' : 'dark'} className="navbar__mark" />
+        <Logo variant="wordmark" tone={overlay ? 'light' : 'dark'} className="navbar__word" />
       </Link>
 
       <button

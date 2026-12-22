@@ -8,18 +8,9 @@
   color: var(--color-cream);
 }
 
-.footer__name {
-  font-family: var(--font-serif);
-  font-size: var(--text-h1);
-  line-height: var(--leading-display);
-}
-
-.footer__sub {
-  margin-top: 8px;
-  font-size: var(--text-label);
-  font-weight: var(--weight-semibold);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+.footer__logo {
+  width: clamp(160px, 16vw, 220px);
+  margin-bottom: 20px;
 }
 
 .footer__signoff {
