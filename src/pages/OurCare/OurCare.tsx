@@ -68,13 +68,25 @@ function OurCare() {
         <div className="treat">
           <p className="eyebrow">What we treat</p>
           <h3 className="treat__title">Common concerns</h3>
-          <ul className="treat__list">
-            {conditions.map((item) => (
-              <li key={item} className="treat__item">
-                {item}
-              </li>
-            ))}
-          </ul>
+          {/* Sliding ticker: the list runs twice so the loop is seamless. The copy is hidden from screen readers. */}
+          <div className="treat__ticker">
+            <div className="treat__track">
+              <ul className="treat__list">
+                {conditions.map((item) => (
+                  <li key={item} className="treat__item">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              <ul className="treat__list treat__list--copy" aria-hidden="true">
+                {conditions.map((item) => (
+                  <li key={item} className="treat__item">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
           <p className="treat__note">
             Not every concern is appropriate for chiropractic care. Your assessment helps guide our
             next steps.
