@@ -28,6 +28,7 @@ function OurCare() {
               <Photo
                 src={item.photo?.src}
                 alt={item.photo?.alt}
+                position={item.photo?.position}
                 label={`Photo: ${item.name}`}
                 className="modality__photo"
               />

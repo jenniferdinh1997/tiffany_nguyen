@@ -10,6 +10,8 @@ export interface NavItem {
 export interface PhotoInfo {
   src: string
   alt: string
+  /** Optional crop focus (CSS object-position), e.g. "center 75%" to show more of the lower part. */
+  position?: string
 }
 
 export interface Step {
@@ -122,7 +124,11 @@ export const modalities: Pillar[] = [
   {
     name: 'Chiropractic adjustments',
     text: 'Hands-on techniques tailored to your individual needs to support joint mobility, movement and musculoskeletal function.',
-    photo: { src: '/images/neck-adjustment.webp', alt: "Dr. Tiffany adjusting a patient's neck" },
+    photo: {
+      src: '/images/neck-adjustment.webp',
+      alt: "Dr. Tiffany adjusting a patient's neck",
+      position: 'center 72%',
+    },
   },
   {
     name: 'Soft tissue therapy',
