@@ -24,7 +24,9 @@ export interface Credential {
   title: string
   /** The certifying organization's website, where visitors can learn more. */
   url: string
-  /** Who runs the certification, shown under the name. */
+  /** One short sentence on what the certification is. */
+  description: string
+  /** Who runs the certification, shown in the link line. */
   source: string
 }
 
@@ -223,11 +225,15 @@ export const values: Pillar[] = [
 export const credentials: Credential[] = [
   {
     title: 'Webster Technique',
+    description:
+      'A specific chiropractic analysis and adjustment that supports pelvic balance and function, commonly used throughout pregnancy.',
     source: 'ICPA',
     url: 'https://icpa4kids.com/',
   },
   {
     title: 'Functional Range Conditioning',
+    description:
+      'A joint training system for building mobility, strength and control, so you can actively use your full range of motion.',
     source: 'Functional Anatomy Seminars',
     url: 'https://functionalanatomyseminars.com/',
   },

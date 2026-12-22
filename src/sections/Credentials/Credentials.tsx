@@ -15,7 +15,10 @@ function Credentials() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <h3 className="credentials__name">{item.title}</h3>
+              <div>
+                <h3 className="credentials__name">{item.title}</h3>
+                <p className="credentials__description">{item.description}</p>
+              </div>
               <span className="credentials__link">
                 Learn more at {item.source}
                 <span aria-hidden="true"> &#8599;</span>
