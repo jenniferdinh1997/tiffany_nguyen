@@ -3,7 +3,7 @@ import FinalCta from '../../components/FinalCta/FinalCta'
 import PageHeader from '../../components/PageHeader/PageHeader'
 import PageMeta from '../../components/PageMeta/PageMeta'
 import Photo from '../../components/Photo/Photo'
-import { BOOKING_URL, BOOK_LABEL, audiences, careSteps, modalities } from '../../content/site'
+import { BOOKING_URL, BOOK_LABEL, audiences, careSteps, conditions, modalities } from '../../content/site'
 import './OurCare.css'
 
 function OurCare() {
@@ -63,6 +63,22 @@ function OurCare() {
               Whatever chapter of life you&rsquo;re in, we&rsquo;re here to meet you where you are.
             </p>
           </div>
+        </div>
+
+        <div className="treat">
+          <p className="eyebrow">What we treat</p>
+          <h3 className="treat__title">Common concerns</h3>
+          <ul className="treat__list">
+            {conditions.map((item) => (
+              <li key={item} className="treat__item">
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p className="treat__note">
+            Not every concern is appropriate for chiropractic care. Your assessment helps guide our
+            next steps.
+          </p>
         </div>
       </section>
 

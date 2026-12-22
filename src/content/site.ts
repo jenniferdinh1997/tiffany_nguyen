@@ -173,6 +173,20 @@ export const audiences: string[] = [
   'Anyone experiencing everyday stiffness, discomfort or movement limitations.',
 ]
 
+// "What we treat": common concerns, from the copy guide. Add only conditions Dr. Tiffany confirms.
+export const conditions: string[] = [
+  'Back discomfort',
+  'Neck discomfort',
+  'Shoulder concerns',
+  'Hip concerns',
+  'Muscle tension',
+  'Stiffness',
+  'Limited movement',
+  'Returning to activity',
+  'Prenatal care',
+  'Postpartum care',
+]
+
 // "The meaning behind Kör Body."
 export const meaning: Pillar[] = [
   {
