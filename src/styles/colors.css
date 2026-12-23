@@ -45,6 +45,7 @@
   --ink: #1C1917;
   --grey: #625A53;
   --grey-dark: #4F4842;
+  --grey-light: #7A716A; /* softest grey that stays readable on beige */
 
   /* 5. White */
   --white: #FFFFFF;
@@ -64,6 +65,7 @@
   --color-linen: var(--beige-light);
   --color-ink: var(--ink); /* main text */
   --color-muted: var(--grey); /* secondary text */
+  --color-soft: var(--grey-light); /* small supporting text, lighter than secondary */
   --color-line: rgb(var(--ink-rgb) / 0.14); /* dividers */
   --color-clay: var(--brown); /* small labels */
   --color-rose: var(--emerald-deep); /* text in the emerald statement sections */

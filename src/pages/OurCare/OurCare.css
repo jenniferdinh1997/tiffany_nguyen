@@ -32,11 +32,12 @@
 /* Check-mark points under each approach. */
 .modality__benefits {
   display: grid;
-  gap: 6px;
+  gap: 2px;
   margin: 4px 0 0;
   padding: 0;
   list-style: none;
-  color: var(--color-ink);
+  line-height: 1.45;
+  color: var(--color-soft);
 }
 
 .modality__benefits li {
