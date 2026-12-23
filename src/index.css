@@ -1,37 +1,5 @@
 :root {
-  /* Kör Body brand palette */
-  --brand-calla: #dce8c3;
-  --brand-breath-of-spring: #babd6d;
-  --brand-anthurium: #ffbf9b;
-  --brand-verdant: #819664;
-  --brand-warm-gold: #ffd06c;
-  --brand-cloth: #ebce99;
-  --brand-lotso-bear: #bd655e;
-  --brand-turquoise: #5aa2a2;
-  --brand-muskwood: #c46845;
-
-  /* Working colors built from the palette. The deeper tones keep small text readable. */
-  --color-cream: #fdf8f3;
-  --color-sand: #f8efdf;
-  --color-clay: #a3522f; /* deep Muskwood, for small labels */
-  --color-ink: #1c1917;
-  --color-muted: #625a53;
-  --color-line: rgb(28 25 23 / 0.14);
-  --color-rose: #9c4f49; /* deep Lotso Bear, for body text */
-  --color-blush: #fff4ee; /* Anthurium Nunzia tint */
-  --color-linen: #faf3e6; /* Cloth tint */
-  --color-sky: var(--brand-turquoise);
-  --color-black: #0b0b0b;
-  --photo-placeholder: linear-gradient(145deg, var(--brand-muskwood), var(--brand-cloth));
-  /* Brand type
-     Instrument Serif: headlines (H1, H2), italic for single accent words
-     Absans: body text and paragraphs, regular only
-     Montserrat: buttons, labels, H3 and H4, semibold or bold
-     Playfair Display: backup display font, not currently used */
-  --font-serif: 'Instrument Serif', Georgia, serif;
-  --font-sans: 'Absans', 'DM Sans', system-ui, sans-serif;
-  --font-label: 'Montserrat', system-ui, sans-serif;
-  --font-backup: 'Playfair Display', Georgia, serif;
+  /* Fonts and text sizes live in styles/typography.css; colors in styles/colors.css. */
   --page-gutter: clamp(16px, 12.5vw, 250px);
   --section-space: clamp(72px, 11vw, 160px);
 }
@@ -51,8 +19,8 @@ body {
   background: var(--color-cream);
   color: var(--color-ink);
   font-family: var(--font-sans);
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
   -webkit-font-smoothing: antialiased;
 }
 
@@ -69,6 +37,7 @@ a {
 h1,
 h2,
 h3,
+h4,
 p {
   margin: 0;
 }
@@ -76,23 +45,26 @@ p {
 h1,
 h2 {
   font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.05;
-  letter-spacing: -0.01em;
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-heading);
+  letter-spacing: var(--tracking-tight);
   text-wrap: balance;
 }
 
 h3,
 h4 {
   font-family: var(--font-label);
-  font-weight: 600;
-  line-height: 1.25;
+  font-weight: var(--weight-semibold);
+  line-height: var(--leading-snug);
   text-wrap: balance;
 }
 
 /* Italic accent words inside headlines, e.g. <em>Always evolving.</em> */
 h1 em,
 h2 em {
+  font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
+  letter-spacing: var(--tracking-accent);
   font-style: italic;
 }
 
@@ -100,30 +72,18 @@ h2 em {
 .eyebrow,
 .button,
 .text-link,
-.card__label,
-.form__field,
 .navbar,
 .footer__nav,
 .footer__sub,
 .footer__social,
 .faq__question,
-.articles__meta,
-.marquee__label,
-.journal-hero__eyebrow,
 .inquire__eyebrow,
-.meet__eyebrow,
-.approach__eyebrow,
-.mobile-visit__eyebrow,
 .services-dark__eyebrow,
-.services-dark__detail,
-.investment__eyebrow,
-.credentials-stamps__eyebrow,
+.credentials__link,
 .testimonials__eyebrow,
-.newsletter__eyebrow,
-.final-cta__eyebrow,
 .timeline__eyebrow,
-.right-place__eyebrow,
-.stamp__detail {
+.welcome__eyebrow,
+.stamp__author {
   font-family: var(--font-label);
 }
 
@@ -159,6 +119,16 @@ h2 em {
   color: var(--color-cream);
 }
 
+.section--blush {
+  background: var(--color-blush);
+}
+
+/* Deep green band with light text; uses the same rules as dark sections. */
+.section--emerald {
+  background: var(--color-sky);
+  color: var(--color-cream);
+}
+
 .section--tight {
   padding-top: clamp(48px, 6vw, 80px);
   padding-bottom: clamp(48px, 6vw, 80px);
@@ -185,24 +155,25 @@ h2 em {
 
 .eyebrow {
   margin-bottom: 20px;
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-clay);
 }
 
-.section--ink .eyebrow {
-  color: var(--brand-anthurium);
+.section--ink .eyebrow,
+.section--emerald .eyebrow {
+  color: var(--emerald-light);
 }
 
 .heading {
   margin-bottom: 28px;
-  font-size: clamp(2.5rem, 5.2vw, 4.75rem);
+  font-size: var(--text-h2);
 }
 
 .heading--sm {
-  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-size: var(--text-h2-sm);
 }
 
 .prose {
@@ -212,34 +183,28 @@ h2 em {
   color: var(--color-muted);
 }
 
-.section--ink .prose {
-  color: rgb(253 248 243 / 0.78);
+.section--ink .prose,
+.section--emerald .prose {
+  color: rgb(var(--cream-rgb) / 0.78);
 }
 
 .prose--lead {
-  font-size: 1.1rem;
+  font-size: var(--text-lead);
 }
 
 .pull-quote {
   font-family: var(--font-serif);
-  font-size: clamp(1.6rem, 2.6vw, 2.2rem);
-  line-height: 1.2;
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
   color: var(--color-ink);
 }
 
-.section--ink .pull-quote {
+.section--ink .pull-quote,
+.section--emerald .pull-quote {
   color: var(--color-cream);
 }
 
 /* ---------- Buttons ---------- */
-
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 24px;
-  margin-top: 40px;
-}
 
 .button {
   display: inline-flex;
@@ -252,9 +217,9 @@ h2 em {
   background: var(--color-ink);
   color: var(--color-cream);
   font: inherit;
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   cursor: pointer;
   transition:
@@ -289,7 +254,7 @@ h2 em {
 }
 
 .button--ghost {
-  border-color: rgb(253 248 243 / 0.8);
+  border-color: rgb(var(--cream-rgb) / 0.8);
   background: transparent;
   color: var(--color-cream);
 }
@@ -309,9 +274,9 @@ h2 em {
 }
 
 .text-link {
-  font-size: 0.8rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   border-bottom: 1px solid currentColor;
   padding-bottom: 2px;
@@ -340,7 +305,7 @@ h2 em {
 }
 
 .card h3 {
-  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  font-size: var(--text-h4);
 }
 
 .card p {
@@ -348,28 +313,11 @@ h2 em {
 }
 
 .card__label {
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.16em;
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
   text-transform: uppercase;
   color: var(--color-clay);
-}
-
-.tag-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tag-list li {
-  padding: 8px 18px;
-  border: 1px solid var(--color-line);
-  border-radius: 999px;
-  background: var(--color-cream);
-  font-size: 0.9rem;
 }
 
 .check-list {
@@ -393,125 +341,4 @@ h2 em {
   width: 12px;
   height: 1px;
   background: var(--color-clay);
-}
-
-/* ---------- Photo placeholder ---------- */
-
-.photo {
-  position: relative;
-  overflow: hidden;
-  border-radius: 24px;
-  background: var(--photo-placeholder);
-  aspect-ratio: 4 / 5;
-}
-
-.photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.photo__label {
-  position: absolute;
-  inset: auto 16px 16px;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgb(253 248 243 / 0.85);
-}
-
-/* ---------- Forms ---------- */
-
-.form {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.form__field {
-  display: grid;
-  gap: 8px;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.form__field--full {
-  grid-column: 1 / -1;
-}
-
-.form input,
-.form textarea {
-  width: 100%;
-  padding: 14px 16px;
-  border: 1px solid var(--color-line);
-  border-radius: 12px;
-  background: var(--color-cream);
-  color: var(--color-ink);
-  font: inherit;
-  font-size: 1rem;
-  letter-spacing: normal;
-  text-transform: none;
-}
-
-.form textarea {
-  min-height: 120px;
-  resize: vertical;
-}
-
-.form__status {
-  grid-column: 1 / -1;
-  color: var(--color-muted);
-}
-
-@media (max-width: 600px) {
-  .form {
-    grid-template-columns: 1fr;
-  }
-}
-
-/* ---------- Page header ---------- */
-
-.page-header {
-  padding-top: clamp(64px, 9vw, 140px);
-  padding-bottom: clamp(48px, 6vw, 96px);
-}
-
-.page-header__title {
-  max-width: 16ch;
-  margin-bottom: 32px;
-  font-family: var(--font-serif);
-  font-size: clamp(2.75rem, 7vw, 6.5rem);
-  line-height: 0.98;
-}
-
-
-.services__list {
-  margin-top: 20px;
-  font-size: 1.1rem;
-}
-
-.journal {
-  display: grid;
-  gap: 20px;
-}
-
-.journal-list {
-  background: var(--color-linen);
-}
-
-.journal-list__more {
-  display: flex;
-  justify-content: center;
-  margin-top: 48px;
-}
-
-.contact__form {
-  max-width: 56rem;
-}
-
-
-.feature-card h3 {
-  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
 }

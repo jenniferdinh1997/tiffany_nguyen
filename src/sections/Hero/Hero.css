@@ -1,0 +1,122 @@
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 120px var(--page-gutter) clamp(24px, 5vh, 64px);
+  overflow: hidden;
+  color: var(--color-cream);
+  /* Warm gradient shows until the real photo is added. */
+  background:
+    /* Darker toward the bottom on small screens, where the text sits over the photo. */
+    linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.45), rgb(var(--shadow-rgb) / 0.4) 25%, rgb(var(--shadow-rgb) / 0.45) 45%, rgb(var(--shadow-rgb) / 0.75)),
+    var(--hero-image) center 35% / cover no-repeat,
+    linear-gradient(135deg, var(--brown), var(--brown-light) 45%, var(--beige));
+}
+
+.hero__content {
+  width: 100%;
+}
+
+.hero__title {
+  margin: 0;
+}
+
+/* The brand wordmark: "KÖR BODY" with "Chiropractic & Wellness" underneath. */
+.hero__logo {
+  width: clamp(300px, 40vw, 580px);
+}
+
+.hero__location {
+  margin-top: clamp(16px, 2.5vh, 24px);
+  font-family: var(--font-label);
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: rgb(var(--cream-rgb) / 0.8);
+}
+
+.hero__tagline {
+  margin-top: clamp(16px, 3vh, 32px);
+  font-family: var(--font-serif);
+  font-size: var(--text-statement);
+  font-family: var(--font-accent); /* accent font */
+  font-weight: var(--weight-accent);
+  letter-spacing: var(--tracking-accent);
+  font-style: italic;
+}
+
+.hero__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px 48px;
+  margin-top: clamp(24px, 4vh, 48px);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero__intro {
+  max-width: 34rem;
+  font-size: var(--text-lead);
+  color: rgb(var(--cream-rgb) / 0.9);
+}
+
+.hero__title,
+.hero__location,
+.hero__tagline,
+.hero__footer {
+  animation: hero-rise 1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero__title {
+  animation-delay: 0.15s;
+}
+
+.hero__location,
+.hero__tagline,
+.hero__footer {
+  animation-delay: 0.3s;
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__title,
+  .hero__location,
+  .hero__tagline,
+  .hero__footer {
+    animation: none;
+  }
+}
+
+/* Wide screens: the portrait photo sits on the right and fades into a warm
+   solid panel behind the headline, so it is never cropped or stretched. */
+@media (min-width: 861px) {
+  .hero {
+    background:
+      /* The photo is about 0.66x as wide as it is tall, so its left edge sits at 100% - 66svh. */
+      linear-gradient(
+        to right,
+        var(--color-hero-panel) calc(100% - 66svh),
+        rgb(var(--brown-rgb) / 0) calc(100% - 66svh + 220px)
+      ),
+      linear-gradient(to bottom, rgb(var(--shadow-rgb) / 0.25), transparent 22%, transparent 70%, rgb(var(--shadow-rgb) / 0.35)),
+      var(--hero-image) right center / auto 100% no-repeat,
+      var(--color-hero-panel);
+  }
+}

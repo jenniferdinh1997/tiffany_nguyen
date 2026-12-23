@@ -1,0 +1,81 @@
+/*
+  Kör Body colors
+  ---------------
+  The single source of truth for every color on the site.
+  Components never write a hex code; they use the variables below.
+
+  The website uses five color families only: emerald green, beige, dark brown, black and white.
+
+  1. Emerald     deep forest emerald greens
+  2. Beige       warm neutrals for backgrounds and cards
+  3. Dark brown  warm dark sections and small labels
+  4. Black       text and dark sections
+  5. White
+  6. Site roles  what each color is used for; change these to restyle the site
+
+  Full brand palette, for reference only (not used on the website):
+  Calla #DCE8C3, Breath of Spring #BABD6D, Anthurium Nunzia #FFBF9B, Verdant #819664,
+  Warm Gold #FFD06C, Cloth #EBCE99, Lotso Bear #BD655E, Turquoise #5AA2A2, Muskwood #C46845
+*/
+
+:root {
+  /* 1. Emerald
+     Deep and darkest shades keep text readable (at least 4.5:1 contrast). */
+  --emerald: #031F05; /* deep forest green, the signature green */
+  --emerald-soft: #1A4220; /* a touch lighter, for depth in gradients */
+  --emerald-light: #D4DFD2;
+  --emerald-pale: #F0F4EE;
+  --emerald-deep: #031F05; /* headings and text on light backgrounds */
+  --emerald-darkest: #021504;
+
+  /* 2. Beige */
+  --beige: #E6DACA;
+  --beige-light: #F3ECE2;
+  --beige-pale: #FAF7F1;
+
+  /* 3. Dark brown */
+  --brown: #4A3026;
+  --brown-light: #7A5A48;
+
+  /* 4. Black (and warm greys for secondary text) */
+  --black: #0B0B0B;
+  --ink: #1C1917;
+  --grey: #625A53;
+  --grey-dark: #4F4842;
+
+  /* 5. White */
+  --white: #FFFFFF;
+
+  /* The -rgb versions are for see-through overlays, e.g. rgb(var(--cream-rgb) / 0.8). */
+  --white-rgb: 255 255 255;
+  --cream-rgb: 250 247 241; /* beige-pale */
+  --ink-rgb: 28 25 23;
+  --black-rgb: 11 11 11;
+  --shadow-rgb: 0 0 0;
+  --emerald-darkest-rgb: 2 21 4;
+  --brown-rgb: 74 48 38;
+
+  /* 6. Site roles */
+  --color-cream: var(--beige-pale); /* page background, light text on dark sections */
+  --color-sand: var(--beige-light);
+  --color-linen: var(--beige-light);
+  --color-ink: var(--ink); /* main text */
+  --color-muted: var(--grey); /* secondary text */
+  --color-line: rgb(var(--ink-rgb) / 0.14); /* dividers */
+  --color-clay: var(--brown); /* small labels */
+  --color-rose: var(--emerald-deep); /* text in the emerald statement sections */
+  --color-blush: var(--emerald-pale); /* background of the emerald statement sections */
+  --color-sky: var(--emerald); /* credentials background */
+  --color-black: var(--black);
+  --color-white: var(--white);
+  --color-hero-panel: var(--brown);
+  --color-dark-section: var(--brown); /* Services section */
+
+  --photo-placeholder: linear-gradient(145deg, var(--emerald), var(--beige));
+
+  /* Logo colors, taken from the Kör Body logo files. */
+  --logo-main: #45392F; /* on light backgrounds */
+  --logo-accent: #5E4541;
+  --logo-main-on-dark: #E0D8CD; /* on dark backgrounds and photos */
+  --logo-accent-on-dark: #BAA996;
+}

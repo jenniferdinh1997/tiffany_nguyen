@@ -1,0 +1,20 @@
+.logo {
+  display: block;
+  height: auto;
+}
+
+.logo--dark .logo__main {
+  fill: var(--logo-main);
+}
+
+.logo--dark .logo__accent {
+  fill: var(--logo-accent);
+}
+
+.logo--light .logo__main {
+  fill: var(--logo-main-on-dark);
+}
+
+.logo--light .logo__accent {
+  fill: var(--logo-accent-on-dark);
+}

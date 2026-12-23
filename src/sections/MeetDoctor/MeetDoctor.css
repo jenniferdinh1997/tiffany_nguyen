@@ -1,0 +1,42 @@
+.meet {
+  display: grid;
+  justify-items: center;
+  padding: clamp(16px, 2vw, 24px) clamp(16px, 2vw, 24px) clamp(64px, 8vw, 110px);
+  background: var(--color-linen);
+  text-align: center;
+}
+
+.meet__photo {
+  width: min(100%, 880px);
+  aspect-ratio: 4 / 3;
+  margin-top: clamp(40px, 5vw, 72px);
+  border-radius: 12px;
+}
+
+.meet__title {
+  margin: clamp(40px, 5vw, 64px) 0 24px;
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  letter-spacing: var(--tracking-tight);
+}
+
+.meet__body {
+  display: grid;
+  gap: 1em;
+  max-width: 44rem;
+  margin-bottom: 36px;
+  color: var(--color-ink);
+}
+
+.meet__lead {
+  font-family: var(--font-serif);
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
+}
+
+@media (max-width: 600px) {
+  .meet__photo {
+    margin-top: 16px;
+    aspect-ratio: 4 / 5;
+  }
+}

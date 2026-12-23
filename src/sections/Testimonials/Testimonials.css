@@ -1,0 +1,101 @@
+.testimonials {
+  padding: clamp(64px, 8vw, 112px) var(--page-gutter);
+  background: var(--color-sky);
+  color: var(--color-cream);
+  text-align: center;
+}
+
+.testimonials__eyebrow {
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+}
+
+.testimonials__title {
+  max-width: 16ch;
+  margin: 12px auto clamp(40px, 6vw, 72px);
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+}
+
+.testimonials__stamps {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(24px, 4vw, 56px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Postage-stamp edge made with a scalloped mask. */
+.stamp {
+  width: min(100%, 270px);
+  padding: 12px;
+  background: var(--color-white);
+  /* Solid middle plus a row of half-circle bites around the edge. */
+  mask:
+    conic-gradient(black 0 0) content-box,
+    radial-gradient(circle 6px, transparent 97%, black) -9px -9px / 18px 18px round;
+  transform: rotate(-4deg);
+  filter: drop-shadow(0 8px 16px rgb(var(--shadow-rgb) / 0.2));
+}
+
+.stamp:nth-child(2) {
+  transform: rotate(3deg);
+}
+
+.stamp:nth-child(3) {
+  transform: rotate(-2deg);
+}
+
+.stamp__inner {
+  display: grid;
+  align-content: space-between;
+  gap: 24px;
+  min-height: 280px;
+  margin: 0;
+  padding: 22px 18px;
+  background: linear-gradient(160deg, var(--emerald-light), var(--emerald-pale));
+  color: var(--color-ink);
+  text-align: left;
+}
+
+.stamp:nth-child(3n + 2) .stamp__inner {
+  background: linear-gradient(160deg, var(--beige), var(--beige-pale));
+}
+
+.stamp:nth-child(3n) .stamp__inner {
+  background: linear-gradient(160deg, var(--white), var(--beige-light));
+}
+
+.stamp__quote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: var(--text-statement);
+  line-height: var(--leading-snug);
+}
+
+.stamp__author {
+  font-family: var(--font-label);
+  font-size: var(--text-label);
+  font-weight: var(--weight-semibold);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
+
+.testimonials__more {
+  margin-top: clamp(40px, 5vw, 64px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .stamp {
+    transition: transform 0.3s ease;
+  }
+
+  .stamp:hover {
+    transform: rotate(0deg) translateY(-4px);
+  }
+}

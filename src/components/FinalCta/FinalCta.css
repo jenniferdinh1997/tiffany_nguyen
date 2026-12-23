@@ -1,0 +1,51 @@
+.final-cta {
+  padding: clamp(16px, 2.4vw, 32px);
+  background: var(--color-black);
+}
+
+.final-cta__frame {
+  display: grid;
+  place-items: center;
+  min-height: clamp(520px, 60vw, 720px);
+  padding: clamp(24px, 5vw, 64px) 16px;
+  border-radius: 10px;
+  background:
+    linear-gradient(rgb(var(--shadow-rgb) / 0.25), rgb(var(--shadow-rgb) / 0.25)),
+    url('/images/treatment-room.jpg') center / cover;
+}
+
+.final-cta__card {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  width: min(100%, 560px);
+  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px);
+  border-radius: 8px;
+  background: rgb(var(--black-rgb) / 0.72);
+  backdrop-filter: blur(10px);
+  color: var(--color-cream);
+  text-align: center;
+}
+
+
+.final-cta__title {
+  font-family: var(--font-serif);
+  font-size: var(--text-h2);
+  line-height: var(--leading-heading);
+  text-transform: uppercase;
+}
+
+.final-cta__body {
+  display: grid;
+  gap: 0.6em;
+  color: rgb(var(--cream-rgb) / 0.85);
+}
+
+.final-cta__body .pull-quote {
+  color: var(--color-cream);
+}
+
+.final-cta__alt {
+  font-size: var(--text-small);
+  color: rgb(var(--cream-rgb) / 0.8);
+}
