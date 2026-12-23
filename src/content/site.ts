@@ -159,9 +159,11 @@ export const modalities: Pillar[] = [
     text: 'Suction therapy uses glass, silicone, or plastic cups placed on skin to create negative pressure.',
     photo: { src: '/images/cupping.webp', alt: "Cupping therapy on a patient's lower back" },
     benefits: [
-      'Helps relieve muscle tightness',
-      'Promotes relaxation',
-      'Complements hands-on care',
+      'Breaks up adhesions and restrictions',
+      'Reduced muscle tension',
+      'Speeds up healing and recovery process',
+      'Pain relief',
+      'Improved mobility',
     ],
   },
   {
