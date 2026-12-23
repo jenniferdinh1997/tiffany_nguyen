@@ -183,9 +183,9 @@ export const modalities: Pillar[] = [
       position: 'center 45%',
     },
     benefits: [
-      'Builds strength and stability',
-      'Improves mobility and control',
-      'Supports your progress at home',
+      'Prevents re-injury and recurrence',
+      'Sustainable, long-term results',
+      'Improves confidence in movement',
     ],
   },
   {
