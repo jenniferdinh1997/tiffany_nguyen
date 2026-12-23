@@ -126,7 +126,7 @@ export const careSteps: Step[] = [
 export const modalities: Pillar[] = [
   {
     name: 'Chiropractic adjustments',
-    text: 'Hands-on techniques tailored to your individual needs to support joint mobility, movement and musculoskeletal function.',
+    text: 'High-velocity, controlled thrusting force applied to joints to improve mechanics and restrictions.',
     photo: {
       src: '/images/neck-adjustment.webp',
       alt: "Dr. Tiffany adjusting a patient's neck",
