@@ -312,6 +312,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'I had a headache, neck pain, and back pain that wouldn’t go away due to my work as a dental assistant. I sit at a desk and bend my neck and back a lot. I made an appointment with Dr. Tiffany. From the start, she really listened to all of my concerns and made me feel heard. Throughout the physical examinations, she was always both professional and reassuring. Dr. Tiffany was dedicated in explaining the exercises and made sure that I understood the treatments. She always made sure that I was comfortable every step of the way. My muscles felt so relaxed after her treatments on me. She’s so patient, knowledgeable, passionate, and gentle to her patients. I can’t recommend her enough.',
   },
+  {
+    quote:
+      'Tiffany is by far the best chiropractor I’ve ever seen. As a woman, I truly appreciate receiving care from someone who understands the female body so well. She’s incredibly gentle and patient during treatments, always taking the time to address my muscle tension thoroughly. After each adjustment, I feel like a completely different person. Her work is that transformative. She also created a tailored treatment plan for me, along with exercises to help maintain my progress and keep my body in balance. I love how she consistently follows up with me, ensuring I’m doing well and offering support when needed.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
