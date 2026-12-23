@@ -267,7 +267,12 @@ export const credentials: Credential[] = [
 ]
 
 // Approved patient testimonials only, with permission. The section stays hidden while this is empty.
-export const testimonials: Testimonial[] = []
+export const testimonials: Testimonial[] = [
+  {
+    quote:
+      'Dr. Tiffany is the absolute best! I started seeing her when I was a few months pregnant and was experiencing severe hip pain. I have a history of back and hip pain, pregnant was making it far worse. Under her care within a few treatments I was pain free and feeling better than I had pre pregnancy! She genuinely cares about her patients and tailors all treatments for their health and success. Will be seeing her again!',
+  },
+]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
 export const faqs: Faq[] = [
