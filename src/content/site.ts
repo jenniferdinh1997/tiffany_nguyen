@@ -169,9 +169,10 @@ export const modalities: Pillar[] = [
       alt: 'Instrument-assisted soft tissue mobilization on the lower back',
     },
     benefits: [
-      'Targets tight or restricted tissue',
-      'Supports mobility and range of motion',
-      'Complements hands-on care',
+      'Breaks up scar tissue',
+      'Improves tissue quality and mobility',
+      'Faster recovery from injury',
+      'Reduced chronic pain',
     ],
   },
   {
