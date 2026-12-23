@@ -320,6 +320,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'Tiffany is the best!! She is so sweet and treated my body with great work! She did cupping, manual release therapies with the right pressure and her adjustments are very great. My body felt so relaxed and better. I need to see her more often!!!!!',
   },
+  {
+    quote:
+      'I have a shoulder injury from my work. I have seen many professionals for physical therapy, acupuncture and had a cortisone shot with other as well but it didn’t help much with my injury. I went to see Tiffany for the first visit, I like how she is very professional. For example, she listened to me about my injury and pain and she focused on working on that area. Since then I only see her and will continue to see her in the future if I need too. I would recommend Tiffany to anyone if you have any injuries.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
