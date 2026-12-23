@@ -308,6 +308,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'This was my first time seeing Tiffany and I can’t express how much of a difference it has made in my life! For my first visit, I felt welcomed and heard. Tiffany took the time to really understand my concerns and created tailored treatment plan for me. The level of professionalism and knowledge shown is outstanding.',
   },
+  {
+    quote:
+      'I had a headache, neck pain, and back pain that wouldn’t go away due to my work as a dental assistant. I sit at a desk and bend my neck and back a lot. I made an appointment with Dr. Tiffany. From the start, she really listened to all of my concerns and made me feel heard. Throughout the physical examinations, she was always both professional and reassuring. Dr. Tiffany was dedicated in explaining the exercises and made sure that I understood the treatments. She always made sure that I was comfortable every step of the way. My muscles felt so relaxed after her treatments on me. She’s so patient, knowledgeable, passionate, and gentle to her patients. I can’t recommend her enough.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
