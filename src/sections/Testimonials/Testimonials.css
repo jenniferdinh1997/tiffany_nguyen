@@ -45,6 +45,8 @@
   height: 100%;
   margin: 0;
   padding: var(--card-pad);
+  /* A little extra room above the stars and quote mark. */
+  padding-top: calc(var(--card-pad) * 1.5);
   border-radius: 14px;
   background: var(--color-linen);
   color: var(--color-ink);
