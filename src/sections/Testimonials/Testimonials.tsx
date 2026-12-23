@@ -9,10 +9,12 @@ function Testimonials() {
 
   return (
     <section className="testimonials">
-      <p className="testimonials__eyebrow">Patient experience</p>
-      <h2 className="testimonials__title">
-        Real care. <em>Real connection.</em>
-      </h2>
+      <p className="testimonials__eyebrow">Patient experiences</p>
+      <h2 className="testimonials__title">Stories of Kör Body</h2>
+      <p className="testimonials__intro">
+        Every body has a unique story. Here are a few from those who have trusted Dr. Tiffany with
+        their care.
+      </p>
       <ul className="testimonials__stamps">
         {testimonials.map((item, i) => (
           <li key={i} className="stamp">

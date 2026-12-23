@@ -14,9 +14,16 @@
 
 .testimonials__title {
   max-width: 16ch;
-  margin: 12px auto clamp(40px, 6vw, 72px);
+  margin: 12px auto 0;
   font-family: var(--font-serif);
   font-size: var(--text-h2);
+}
+
+.testimonials__intro {
+  max-width: 34rem;
+  margin: 20px auto clamp(40px, 6vw, 72px);
+  font-size: var(--text-lead);
+  color: rgb(var(--cream-rgb) / 0.9);
 }
 
 .testimonials__stamps {
