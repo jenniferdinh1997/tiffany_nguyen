@@ -300,6 +300,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'I always feel amazing after my treatments with Tiffany. I’ve never had anyone like Tiffany treat me in the way that she does before. She is so different and incredibly skilled. Tiffany spends so much time with me and puts in so much effort into making sure I feel my best. She goes the extra mile for her patients. I honestly wish I was able to be treated by her more often.',
   },
+  {
+    quote:
+      'My treatments with Tiffany was amazing! Tiffany is knowledgeable in her field and I can tell she truly has a passion for chiropractic practice. She made sure I was comfortable with the intensity of pressures before applying more. She also provided me with stretches I can do at home to help relieve the pain.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
