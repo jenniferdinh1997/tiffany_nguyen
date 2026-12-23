@@ -304,6 +304,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'My treatments with Tiffany was amazing! Tiffany is knowledgeable in her field and I can tell she truly has a passion for chiropractic practice. She made sure I was comfortable with the intensity of pressures before applying more. She also provided me with stretches I can do at home to help relieve the pain.',
   },
+  {
+    quote:
+      'This was my first time seeing Tiffany and I can’t express how much of a difference it has made in my life! For my first visit, I felt welcomed and heard. Tiffany took the time to really understand my concerns and created tailored treatment plan for me. The level of professionalism and knowledge shown is outstanding.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
