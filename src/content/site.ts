@@ -34,7 +34,8 @@ export interface Credential {
 
 export interface Testimonial {
   quote: string
-  author: string
+  /** Optional. Leave out to show the quote without a name. */
+  author?: string
 }
 
 export interface Faq {

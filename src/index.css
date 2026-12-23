@@ -83,7 +83,7 @@ h2 em {
 .testimonials__eyebrow,
 .timeline__eyebrow,
 .welcome__eyebrow,
-.stamp__author {
+.testimonial__author {
   font-family: var(--font-label);
 }
 
