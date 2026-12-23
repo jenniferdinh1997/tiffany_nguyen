@@ -56,6 +56,28 @@
   color: rgb(var(--cream-rgb) / 0.8);
 }
 
+/* Check-mark points under each approach. */
+.services-dark__benefits {
+  display: grid;
+  gap: 6px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-cream);
+}
+
+.services-dark__benefits li {
+  position: relative;
+  padding-left: 1.6em;
+}
+
+.services-dark__benefits li::before {
+  content: '\2714';
+  position: absolute;
+  left: 0;
+  color: var(--beige);
+}
+
 .services-dark__more {
   display: flex;
   flex-wrap: wrap;

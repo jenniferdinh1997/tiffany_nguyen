@@ -20,6 +20,13 @@ function ServicesDark() {
           <li key={item.name} className="services-dark__item">
             <h3 className="services-dark__name">{item.name}</h3>
             <p className="services-dark__body">{item.text}</p>
+            {item.benefits && (
+              <ul className="services-dark__benefits">
+                {item.benefits.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ul>
