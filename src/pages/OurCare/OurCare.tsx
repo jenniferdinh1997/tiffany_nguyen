@@ -32,7 +32,10 @@ function OurCare() {
                 label={`Photo: ${item.name}`}
                 className="modality__photo"
               />
-              <h2 className="modality__name">{item.name}</h2>
+              <h2 className="modality__name">
+                {item.name}
+                {item.note && <span className="modality__note"> {item.note}</span>}
+              </h2>
               <p className="modality__text">{item.text}</p>
               {item.benefits && (
                 <ul className="modality__benefits">

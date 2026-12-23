@@ -46,6 +46,8 @@ export interface Faq {
 
 export interface Pillar {
   name: string
+  /** Optional small note shown after the name in a lighter color, e.g. "(Static / Dynamic)". */
+  note?: string
   text: string
   photo?: PhotoInfo
   /** Short check-mark points shown under the description on the Our Care page. */
@@ -153,7 +155,8 @@ export const modalities: Pillar[] = [
   },
   {
     name: 'Cupping therapy',
-    text: 'A complementary hands-on therapy that may help address muscular discomfort and support movement.',
+    note: '(Static / Dynamic)',
+    text: 'Suction therapy uses glass, silicone, or plastic cups placed on skin to create negative pressure.',
     photo: { src: '/images/cupping.webp', alt: "Cupping therapy on a patient's lower back" },
     benefits: [
       'Helps relieve muscle tightness',

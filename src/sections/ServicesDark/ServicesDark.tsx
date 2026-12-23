@@ -18,7 +18,10 @@ function ServicesDark() {
       <ul className="services-dark__grid">
         {modalities.map((item) => (
           <li key={item.name} className="services-dark__item">
-            <h3 className="services-dark__name">{item.name}</h3>
+            <h3 className="services-dark__name">
+              {item.name}
+              {item.note && <span className="services-dark__note"> {item.note}</span>}
+            </h3>
             <p className="services-dark__body">{item.text}</p>
           </li>
         ))}

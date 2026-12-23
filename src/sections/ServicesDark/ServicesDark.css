@@ -52,6 +52,11 @@
   font-size: var(--text-h4);
 }
 
+.services-dark__note {
+  font-weight: var(--weight-regular);
+  color: rgb(var(--cream-rgb) / 0.6);
+}
+
 .services-dark__body {
   color: rgb(var(--cream-rgb) / 0.8);
 }

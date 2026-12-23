@@ -25,6 +25,11 @@
   line-height: var(--leading-snug);
 }
 
+.modality__note {
+  font-weight: var(--weight-regular);
+  color: var(--color-soft);
+}
+
 .modality__text {
   color: var(--color-muted);
 }
