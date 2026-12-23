@@ -19,16 +19,11 @@ function Testimonials() {
         {testimonials.map((item, i) => (
           <li key={i}>
             <figure className="testimonial">
-              <span className="testimonial__stars" aria-hidden="true">
-                &#9733;&#9733;&#9733;&#9733;&#9733;
-              </span>
-              <span className="testimonial__mark" aria-hidden="true">
-                &ldquo;
-              </span>
+              <div className="testimonial__top" aria-hidden="true">
+                <span className="testimonial__mark">&ldquo;</span>
+                <span className="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              </div>
               <blockquote className="testimonial__quote">{item.quote}</blockquote>
-              <span className="testimonial__mark testimonial__mark--end" aria-hidden="true">
-                &rdquo;
-              </span>
               {item.author && <figcaption className="testimonial__author">{item.author}</figcaption>}
             </figure>
           </li>
