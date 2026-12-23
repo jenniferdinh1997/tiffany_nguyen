@@ -10,7 +10,6 @@ import {
   MAPS_URL,
   OFFICE_ADDRESS,
   OFFICE_EMAIL,
-  OFFICE_HOST,
   OFFICE_HOURS,
   OFFICE_PHONE,
   PRACTICE_NAME,
@@ -66,7 +65,6 @@ function Contact() {
           </p>
           <address className="contact__address">
             <strong>{PRACTICE_NAME}</strong>
-            <span>{OFFICE_HOST}</span>
             <span>{OFFICE_ADDRESS}</span>
             <span>{OFFICE_HOURS}</span>
             <span>

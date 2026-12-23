@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import Logo from '../Logo/Logo'
-import { INSTAGRAM_HANDLE, INSTAGRAM_URL, OFFICE_ADDRESS, OFFICE_HOST, footerLinks } from '../../content/site'
+import { INSTAGRAM_HANDLE, INSTAGRAM_URL, OFFICE_ADDRESS, footerLinks } from '../../content/site'
 import './Footer.css'
 
 function Footer() {
@@ -23,7 +23,7 @@ function Footer() {
         <p>Fountain Valley, California</p>
         <p>↳ Dr. Tiffany Nguyen, DC, California Licensed Chiropractor</p>
         <p>
-          ↳ {OFFICE_HOST}, {OFFICE_ADDRESS}
+          ↳ {OFFICE_ADDRESS}
         </p>
         <a
           href={INSTAGRAM_URL}

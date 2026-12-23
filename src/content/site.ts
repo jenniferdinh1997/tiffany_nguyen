@@ -66,13 +66,12 @@ export const INSTAGRAM_URL = `https://www.instagram.com/${INSTAGRAM_HANDLE}/`
 
 // Location and contact details. Replace the bracketed placeholders once they are verified.
 export const PRACTICE_NAME = 'Kör Body Chiropractic & Wellness'
-export const OFFICE_HOST = 'Inside Skin & Soul'
-export const OFFICE_ADDRESS = '[Verified street address], Fountain Valley, CA [ZIP]'
+export const OFFICE_ADDRESS = '10900 Warner Ave Ste 124, Fountain Valley, CA 92708'
 export const OFFICE_HOURS = '[Approved business hours]'
 export const OFFICE_EMAIL = '[Business email]'
 export const OFFICE_PHONE = '[Business phone]'
-// Google Maps link for "Get directions" buttons. They point to the contact page until this is set.
-export const MAPS_URL: string | null = null
+// Google Maps search for the office address, used by "Get directions" buttons.
+export const MAPS_URL: string | null = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(OFFICE_ADDRESS)}`
 
 export const navLinks: NavItem[] = [
   { label: 'About', to: '/about' },
