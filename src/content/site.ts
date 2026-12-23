@@ -316,6 +316,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'Tiffany is by far the best chiropractor I’ve ever seen. As a woman, I truly appreciate receiving care from someone who understands the female body so well. She’s incredibly gentle and patient during treatments, always taking the time to address my muscle tension thoroughly. After each adjustment, I feel like a completely different person. Her work is that transformative. She also created a tailored treatment plan for me, along with exercises to help maintain my progress and keep my body in balance. I love how she consistently follows up with me, ensuring I’m doing well and offering support when needed.',
   },
+  {
+    quote:
+      'Tiffany is the best!! She is so sweet and treated my body with great work! She did cupping, manual release therapies with the right pressure and her adjustments are very great. My body felt so relaxed and better. I need to see her more often!!!!!',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
