@@ -178,8 +178,9 @@ export const modalities: Pillar[] = [
     name: 'Mobility and corrective exercises',
     text: 'Targeted, progressive exercises designed to address specific dysfunctions and imbalances.',
     photo: {
-      src: '/images/dr-tiffany-cupping-stretch.webp',
-      alt: 'Dr. Tiffany guiding a patient through a stretch',
+      src: '/images/shoulder-assessment.webp',
+      alt: "Dr. Tiffany checking a seated patient's shoulder and neck movement",
+      position: 'center 45%',
     },
     benefits: [
       'Builds strength and stability',
