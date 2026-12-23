@@ -292,6 +292,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'I’ve had a great experience with Tiffany. She’s knowledgeable, professional, and really takes the time to listen. She’s super easy to talk to. I never felt rushed at my appointments. My body feels so much better since starting my treatment. Highly recommend!',
   },
+  {
+    quote:
+      'I have a shoulder injury and need to go through therapy. I tried acupuncture, cortisone shot and have seen other professionals but it did not help much with my pain. I still couldn’t lift my hand or move. So, I went to see a chiropractor and her name is Tiffany. My first time seeing her, I really like her. She was very professional and she listened to me and paid attention to how I felt and wants to help me feel better. Since I have seen Tiffany I feel a lot better now, I am able to lift my hand and move without as much pain as before, thanks to Tiffany. I would highly recommend her to anyone. Don’t hesitate to see her if you have any injuries.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
