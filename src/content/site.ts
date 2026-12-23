@@ -48,6 +48,8 @@ export interface Pillar {
   name: string
   text: string
   photo?: PhotoInfo
+  /** Short check-mark points shown under the description on the Our Care page. */
+  benefits?: string[]
 }
 
 // The main call to action, used on every booking button.
@@ -130,6 +132,11 @@ export const modalities: Pillar[] = [
       alt: "Dr. Tiffany adjusting a patient's neck",
       position: 'center 72%',
     },
+    benefits: [
+      'Supports joint mobility',
+      'Helps ease stiffness and discomfort',
+      'Supports posture and movement quality',
+    ],
   },
   {
     name: 'Soft tissue therapy',
@@ -138,11 +145,21 @@ export const modalities: Pillar[] = [
       src: '/images/low-back-adjustment.webp',
       alt: 'Hands-on soft tissue work on the lower back',
     },
+    benefits: [
+      'Helps release muscle tension',
+      'Eases tightness and discomfort',
+      'Supports range of motion',
+    ],
   },
   {
     name: 'Cupping therapy',
     text: 'A complementary hands-on therapy that may help address muscular discomfort and support movement.',
     photo: { src: '/images/cupping.webp', alt: "Cupping therapy on a patient's lower back" },
+    benefits: [
+      'Helps relieve muscle tightness',
+      'Promotes relaxation',
+      'Complements hands-on care',
+    ],
   },
   {
     name: 'Instrument-assisted soft tissue mobilization',
@@ -151,6 +168,11 @@ export const modalities: Pillar[] = [
       src: '/images/muscle-scraping.webp',
       alt: 'Instrument-assisted soft tissue mobilization on the lower back',
     },
+    benefits: [
+      'Targets tight or restricted tissue',
+      'Supports mobility and range of motion',
+      'Complements hands-on care',
+    ],
   },
   {
     name: 'Mobility and rehabilitation',
@@ -159,14 +181,29 @@ export const modalities: Pillar[] = [
       src: '/images/dr-tiffany-cupping-stretch.webp',
       alt: 'Dr. Tiffany guiding a patient through a stretch',
     },
+    benefits: [
+      'Builds strength and stability',
+      'Improves mobility and control',
+      'Supports your progress at home',
+    ],
   },
   {
     name: 'Kinesiology taping',
     text: 'A supportive technique that may be incorporated into your care based on your individual needs and activities.',
+    benefits: [
+      'Offers support during activity',
+      'Supports comfort as you move',
+      'Keeps your full range of motion',
+    ],
   },
   {
     name: 'Prenatal chiropractic care',
     text: 'Individualized care that considers the physical changes, comfort and movement needs of the body throughout pregnancy.',
+    benefits: [
+      'Care adapted to each stage of pregnancy',
+      'Helps ease pregnancy-related discomfort',
+      'Supports posture as your body changes',
+    ],
   },
 ]
 

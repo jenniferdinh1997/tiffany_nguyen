@@ -34,6 +34,13 @@ function OurCare() {
               />
               <h2 className="modality__name">{item.name}</h2>
               <p className="modality__text">{item.text}</p>
+              {item.benefits && (
+                <ul className="modality__benefits">
+                  {item.benefits.map((point) => (
+                    <li key={point}>{point}</li>
+                  ))}
+                </ul>
+              )}
             </article>
           ))}
         </div>

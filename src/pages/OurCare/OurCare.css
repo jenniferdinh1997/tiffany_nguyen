@@ -29,6 +29,28 @@
   color: var(--color-muted);
 }
 
+/* Check-mark points under each approach. */
+.modality__benefits {
+  display: grid;
+  gap: 6px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ink);
+}
+
+.modality__benefits li {
+  position: relative;
+  padding-left: 1.6em;
+}
+
+.modality__benefits li::before {
+  content: '\2714';
+  position: absolute;
+  left: 0;
+  color: var(--emerald);
+}
+
 .our-care__list-intro {
   margin-bottom: 16px;
   font-size: var(--text-lead);
