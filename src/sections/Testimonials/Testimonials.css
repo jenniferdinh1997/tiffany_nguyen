@@ -51,7 +51,27 @@
   text-align: left;
 }
 
+/* Quote mark on the left, five stars centered on the same line. */
+.testimonial__top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+}
+
+.testimonial__stars {
+  grid-column: 2;
+  font-size: 1rem;
+  letter-spacing: 0.15em;
+  line-height: 1;
+  /* The quote mark's ink rises above its short line box, so the stars lift a little to line up with it. */
+  margin-top: -0.3rem;
+  color: var(--star);
+}
+
 .testimonial__mark {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
   font-family: var(--font-accent);
   font-size: 3.5rem;
   font-style: italic;

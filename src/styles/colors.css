@@ -37,6 +37,9 @@
   --brown: #4A3026;
   --brown-light: #7A5A48;
 
+  /* Review stars: a soft golden yellow, used only for the testimonial stars. */
+  --star: #E2B93B;
+
   /* 4. Black (and warm greys for secondary text) */
   --black: #0B0B0B;
   --ink: #1C1917;
