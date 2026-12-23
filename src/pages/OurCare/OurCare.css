@@ -49,7 +49,8 @@
   content: '\2714';
   position: absolute;
   left: 0;
-  color: var(--emerald);
+  /* Same soft grey as the text, so the marks stay light. */
+  color: var(--color-soft);
 }
 
 .our-care__list-intro {
