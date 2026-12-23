@@ -47,6 +47,8 @@
   padding: var(--card-pad);
   /* A little extra room above the stars and quote mark. */
   padding-top: calc(var(--card-pad) * 1.5);
+  /* Extra room on the sides so the testimonial reads as a narrower column. */
+  padding-inline: calc(var(--card-pad) * 1.6);
   border-radius: 14px;
   background: var(--color-linen);
   color: var(--color-ink);
