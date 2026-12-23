@@ -163,7 +163,7 @@ export const modalities: Pillar[] = [
   },
   {
     name: 'Instrument-assisted soft tissue mobilization',
-    text: 'Specialized tools used as part of an individualized approach to soft tissue care and mobility.',
+    text: 'Uses specialized stainless steel instruments to apply controlled microtrauma to soft tissue, triggering the body’s healing response.',
     photo: {
       src: '/images/muscle-scraping.webp',
       alt: 'Instrument-assisted soft tissue mobilization on the lower back',
