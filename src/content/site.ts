@@ -284,6 +284,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'I have gone to Dr. Nguyen numerous of times for my back, neck, and trap issues. I always walk out feeling so relieved! She is attentive to detail and has extraordinary bedside manner. I recommend all my friends to her :)',
   },
+  {
+    quote:
+      'I had a great experience with Tiffany during my appointment. Tiffany demonstrated impressive skill and professionalism while adjusting my back. Her gentle approach and clear explanations made me feel at ease, and I noticed a significant improvement in my discomfort right away. She broke down the details of the procedure and explained everything she was doing, so I felt informed and comfortable throughout. I highly recommend her for anyone seeking quality chiropractic care.',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.

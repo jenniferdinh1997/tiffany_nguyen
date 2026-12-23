@@ -27,15 +27,21 @@
 }
 
 .testimonials__list {
-  display: grid;
-  /* Cards up to 344px wide, so three fit side by side inside the page margins. */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 344px));
+  /* Cards up to 344px wide, so three fit side by side inside the page margins.
+     Cards left over on the last row are centered. */
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 16px;
   max-width: 1080px;
   margin: 0 auto;
   padding: 0;
   list-style: none;
+}
+
+.testimonials__list > li {
+  flex: 0 1 344px;
+  min-width: min(100%, 260px);
 }
 
 /* Quote card, matching the rounded beige cards used for certifications. */
