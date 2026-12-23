@@ -133,9 +133,9 @@ export const modalities: Pillar[] = [
       position: 'center 72%',
     },
     benefits: [
-      'Supports joint mobility',
-      'Helps ease stiffness and discomfort',
-      'Supports posture and movement quality',
+      'Restores joint mobility',
+      'Pain relief and improved function',
+      'Better posture and movement quality',
     ],
   },
   {
