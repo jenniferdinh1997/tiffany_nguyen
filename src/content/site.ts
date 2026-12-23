@@ -288,6 +288,10 @@ export const testimonials: Testimonial[] = [
     quote:
       'I had a great experience with Tiffany during my appointment. Tiffany demonstrated impressive skill and professionalism while adjusting my back. Her gentle approach and clear explanations made me feel at ease, and I noticed a significant improvement in my discomfort right away. She broke down the details of the procedure and explained everything she was doing, so I felt informed and comfortable throughout. I highly recommend her for anyone seeking quality chiropractic care.',
   },
+  {
+    quote:
+      'I’ve had a great experience with Tiffany. She’s knowledgeable, professional, and really takes the time to listen. She’s super easy to talk to. I never felt rushed at my appointments. My body feels so much better since starting my treatment. Highly recommend!',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.
