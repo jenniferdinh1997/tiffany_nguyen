@@ -280,6 +280,10 @@ export const testimonials: Testimonial[] = [
       'Thanks to her expertise, I left feeling better both physically and mentally. I highly recommend Dr. Tiffany to anyone seeking a skilled and compassionate chiropractor!',
     ].join('\n\n'),
   },
+  {
+    quote:
+      'I have gone to Dr. Nguyen numerous of times for my back, neck, and trap issues. I always walk out feeling so relieved! She is attentive to detail and has extraordinary bedside manner. I recommend all my friends to her :)',
+  },
 ]
 
 // Answers use only confirmed details. Pricing, visit lengths and policies are added once confirmed.

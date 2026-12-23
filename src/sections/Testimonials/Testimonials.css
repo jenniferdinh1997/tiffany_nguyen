@@ -28,7 +28,8 @@
 
 .testimonials__list {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 360px));
+  /* Cards up to 344px wide, so three fit side by side inside the page margins. */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 344px));
   justify-content: center;
   gap: 16px;
   max-width: 1080px;
