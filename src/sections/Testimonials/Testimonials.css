@@ -94,6 +94,10 @@
   line-height: var(--leading-snug);
 }
 
+.testimonial__quote p + p {
+  margin-top: 0.9em;
+}
+
 .testimonial__author {
   margin-top: 8px;
   font-family: var(--font-label);

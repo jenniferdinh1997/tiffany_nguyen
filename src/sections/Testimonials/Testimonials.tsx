@@ -23,7 +23,11 @@ function Testimonials() {
                 <span className="testimonial__mark">&ldquo;</span>
                 <span className="testimonial__stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
               </div>
-              <blockquote className="testimonial__quote">{item.quote}</blockquote>
+              <blockquote className="testimonial__quote">
+                {item.quote.split(/\n\s*\n/).map((para) => (
+                  <p key={para}>{para}</p>
+                ))}
+              </blockquote>
               {item.author && <figcaption className="testimonial__author">{item.author}</figcaption>}
             </figure>
           </li>

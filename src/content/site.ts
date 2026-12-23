@@ -33,6 +33,7 @@ export interface Credential {
 }
 
 export interface Testimonial {
+  /** The patient's words. Separate paragraphs with a blank line. */
   quote: string
   /** Optional. Leave out to show the quote without a name. */
   author?: string
@@ -271,6 +272,13 @@ export const testimonials: Testimonial[] = [
   {
     quote:
       'Dr. Tiffany is the absolute best! I started seeing her when I was a few months pregnant and was experiencing severe hip pain. I have a history of back and hip pain, pregnant was making it far worse. Under her care within a few treatments I was pain free and feeling better than I had pre pregnancy! She genuinely cares about her patients and tailors all treatments for their health and success. Will be seeing her again!',
+  },
+  {
+    quote: [
+      'I recently visited Dr. Tiffany, and I couldn’t be more impressed. She was extremely helpful, knowledgeable, and took the time to thoroughly understand my concerns. Her patient and caring approach made me feel completely at ease throughout the process.',
+      'What stood out the most was her passion for her work. It’s clear that she genuinely cares about her patients and is dedicated to helping them feel their best. She explained everything in detail, ensuring that I understood the treatments and their benefits.',
+      'Thanks to her expertise, I left feeling better both physically and mentally. I highly recommend Dr. Tiffany to anyone seeking a skilled and compassionate chiropractor!',
+    ].join('\n\n'),
   },
 ]
 
