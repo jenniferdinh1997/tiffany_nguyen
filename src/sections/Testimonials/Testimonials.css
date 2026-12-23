@@ -56,6 +56,9 @@
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: start;
+  /* Shorter than the big quote mark, so the testimonial sits closer to the top row. */
+  height: 1.25rem;
+  margin-bottom: 6px;
 }
 
 .testimonial__stars {
