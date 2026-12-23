@@ -175,8 +175,8 @@ export const modalities: Pillar[] = [
     ],
   },
   {
-    name: 'Mobility and rehabilitation',
-    text: 'Personalized exercises and movement strategies designed to help develop mobility, strength, stability and confidence in your body’s capabilities.',
+    name: 'Mobility and corrective exercises',
+    text: 'Targeted, progressive exercises designed to address specific dysfunctions and imbalances.',
     photo: {
       src: '/images/dr-tiffany-cupping-stretch.webp',
       alt: 'Dr. Tiffany guiding a patient through a stretch',

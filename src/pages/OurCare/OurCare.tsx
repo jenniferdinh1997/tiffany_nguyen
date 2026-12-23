@@ -11,7 +11,7 @@ function OurCare() {
     <>
       <PageMeta
         title="Our Care | Kör Body Chiropractic & Wellness"
-        description="Whole-body chiropractic care in Fountain Valley, CA: adjustments, soft tissue therapy, cupping, mobility and rehabilitation, kinesiology taping and prenatal care."
+        description="Whole-body chiropractic care in Fountain Valley, CA: adjustments, soft tissue therapy, cupping, mobility and corrective exercises, kinesiology taping and prenatal care."
       />
       <PageHeader eyebrow="Our care" title="A whole-body approach to chiropractic care">
         <p>
